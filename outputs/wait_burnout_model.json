@@ -1,0 +1,18 @@
+{
+  "n_country_years": 224,
+  "n_countries": 32,
+  "years": [
+    2018,
+    2024
+  ],
+  "country_fe": {
+    "weeks_per_burnout_point": 0.511,
+    "cluster_se": 0.049,
+    "within_r2": 0.573
+  },
+  "country_and_year_fe": {
+    "weeks_per_burnout_point": 0.195,
+    "cluster_se": 0.13,
+    "within_r2": 0.018
+  }
+}

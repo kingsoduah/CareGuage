@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CareGauge problem</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0F6E6E;--amber:#C98A1B;--red:#B4442F;--ink:#1D2622;--paper:#FAFAF7;--muted:#55615B;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--paper);font-family:"Source Sans 3",sans-serif;color:var(--ink)}
+.photo{position:absolute;left:0;top:0;bottom:0;width:820px;background:url(img/A_Nigerian_Nurse_attending_to_a_patient1.jpg) 100% center/cover}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,23,.92) 0%,rgba(18,26,23,.75) 30%,rgba(18,26,23,0) 52%,rgba(18,26,23,0) 88%,rgba(18,26,23,.55) 100%)}
+.story{position:absolute;left:64px;right:64px;top:92px;z-index:2;color:var(--paper);font-size:36px;line-height:1.32;font-weight:600;text-wrap:pretty}
+.story b{color:#F0B54A;font-weight:700}
+.credit{position:absolute;left:56px;bottom:22px;z-index:2;font-size:14px;color:rgba(255,255,255,.7)}
+.panel{position:absolute;left:820px;right:0;top:0;bottom:0;padding:92px 96px 0 100px}
+.kicker{font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal)}
+h2{margin-top:18px;font-size:84px;font-weight:800;line-height:1.02;letter-spacing:-1.5px}
+.lede{margin-top:22px;font-size:30px;color:var(--muted);line-height:1.35;max-width:900px}
+.chart{margin-top:58px}
+.chart .t{font-size:26px;font-weight:700}
+.chart .t span{font-weight:400;color:var(--muted)}
+.row{display:flex;align-items:center;margin-top:26px}
+.yr{width:96px;flex:none;font-size:30px;font-weight:600;color:var(--muted)}
+.bar{height:92px;border-radius:0 8px 8px 0;display:flex;align-items:center;justify-content:flex-end;padding-right:24px;color:#fff;font-size:44px;font-weight:800}
+.bar small{font-size:24px;font-weight:600;margin-left:8px;opacity:.9}
+.b19{width:calc(9.9/17.3*780px);background:var(--teal)}
+.b21{width:780px;background:var(--red)}
+.delta{margin-left:26px;font-size:30px;font-weight:700;color:var(--red);line-height:1.1}
+.ng{margin-top:56px;display:flex;gap:64px}
+.ng .flag{font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+.ng p{font-size:30px;line-height:1.3}
+.ng b{font-size:46px;font-weight:800;display:block;line-height:1.05;margin-bottom:4px}
+.src{position:absolute;left:100px;bottom:40px;font-size:18px;color:#7A847F}
+</style></head><body>
+<div class="photo">
+  <p class="story">Behind every number on this slide<br>is a patient <b>waiting for a bed.</b></p>
+  <p class="credit">Nurse with a patient, Nigeria. Photo: Jamie Tubers, Wikimedia Commons, CC BY-SA 4.0</p>
+</div>
+<div class="panel">
+  <div class="kicker">The problem</div>
+  <h2>When hospitals are full, care comes late.</h2>
+  <div class="chart">
+    <div class="t">Wait for planned surgery <span>(average across 32 countries)</span></div>
+    <div class="row"><div class="yr">2019</div><div class="bar b19">9.9<small>wks</small></div></div>
+    <div class="row"><div class="yr">2021</div><div class="bar b21">17.3<small>wks</small></div><div class="delta">+75%</div></div>
+  </div>
+  <div class="ng">
+    <div><div class="flag">Nigeria</div><p><b>66.9% to 85.0%</b>of ICU beds full, the second<br>biggest rise of 32 countries</p></div>
+    <div><div class="flag">&nbsp;</div><p><b>14.5 weeks</b>for planned surgery, 27%<br>longer than before COVID</p></div>
+  </div>
+  <div class="src">Source: team analysis of the 10Alytics hackathon dataset (synthetic), 32 countries, 2018 to 2024</div>
+</div>
+</body></html>

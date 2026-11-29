@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CareGauge title</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0F6E6E;--amber:#C98A1B;--red:#B4442F;--ink:#1D2622;--paper:#FAFAF7;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ink);font-family:"Source Sans 3",sans-serif}
+.photo{position:absolute;inset:0;background:url(img/Paediatric_ward_General_hospital_Ilorin.jpg) center 55%/cover;filter:brightness(1.12) contrast(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,26,23,.94) 0%,rgba(18,26,23,.8) 40%,rgba(18,26,23,.2) 70%,rgba(18,26,23,0) 100%)}
+.content{position:absolute;left:128px;top:0;bottom:0;width:1060px;display:flex;flex-direction:column;justify-content:center}
+.brand{display:flex;align-items:center;gap:36px}
+.brand svg{width:150px;height:96px;flex:none}
+.brand h1{font-size:150px;font-weight:800;color:var(--paper);letter-spacing:-3px;line-height:1}
+.tag{margin-top:44px;font-size:60px;font-weight:600;color:var(--paper);line-height:1.12;max-width:960px}
+.tag em{font-style:normal;color:#F0B54A}
+.sub{margin-top:28px;font-size:30px;color:#C6D1CC;line-height:1.4;max-width:900px}
+.foot{position:absolute;left:128px;bottom:84px;display:flex;align-items:center;gap:28px;font-size:26px;color:#DCE4E0;font-weight:600}
+.sdg{background:var(--amber);color:#fff;padding:10px 20px;border-radius:6px;font-weight:700;letter-spacing:.5px}
+.sep{width:2px;height:30px;background:rgba(255,255,255,.35)}
+.credit{position:absolute;right:28px;bottom:20px;font-size:15px;color:rgba(255,255,255,.7)}
+</style></head><body>
+<div class="photo"></div><div class="shade"></div>
+<div class="content">
+  <div class="brand">
+    <svg viewBox="0 0 150 96" aria-hidden="true">
+      <path d="M15 85 A60 60 0 0 1 44.6 33.1" fill="none" stroke="#0F6E6E" stroke-width="20"/>
+      <path d="M47.5 31.5 A60 60 0 0 1 102.5 31.5" fill="none" stroke="#C98A1B" stroke-width="20"/>
+      <path d="M105.4 33.1 A60 60 0 0 1 135 85" fill="none" stroke="#B4442F" stroke-width="20"/>
+      <path d="M75 85 L114 47 L79 92 Z" fill="#FAFAF7"/>
+    </svg>
+    <h1>CareGauge</h1>
+  </div>
+  <p class="tag">Treat <em>more patients</em> with the beds hospitals already have.</p>
+  <p class="sub">Shows where 32 health systems are overloaded, where capacity is wasted, and what to fix first.</p>
+</div>
+<div class="foot">
+  <span>10Alytics Global Hackathon 2026</span><span class="sep"></span>
+  <span>Health Track</span><span class="sep"></span>
+  <span class="sdg">SDG 12</span><span>Responsible consumption and production</span>
+</div>
+<div class="credit">Paediatric ward, General Hospital Ilorin. Photo: Jamie Tubers, Wikimedia Commons, CC BY-SA 4.0</div>
+</body></html>

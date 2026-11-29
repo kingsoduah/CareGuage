@@ -1,0 +1,1896 @@
+{
+  "A": {
+    "n_countries": 32,
+    "n_country_years": 224,
+    "years": [
+      2018,
+      2024
+    ],
+    "heatmap": {
+      "keys": [
+        "log_spend",
+        "burnout_index",
+        "vacancy_rate_pct",
+        "staff_per_1000",
+        "elective_wait_weeks",
+        "avg_length_of_stay_days"
+      ],
+      "labels": [
+        "Spending per person (log)",
+        "Staff burnout (0 to 100)",
+        "Vacant posts (%)",
+        "Doctors + nurses per 1,000",
+        "Surgery wait (weeks)",
+        "Length of stay (days)"
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.34,
+          -0.6,
+          0.94,
+          -0.54,
+          0.33
+        ],
+        [
+          0.34,
+          1.0,
+          0.03,
+          0.33,
+          -0.37,
+          0.04
+        ],
+        [
+          -0.6,
+          0.03,
+          1.0,
+          -0.49,
+          0.26,
+          -0.35
+        ],
+        [
+          0.94,
+          0.33,
+          -0.49,
+          1.0,
+          -0.53,
+          0.41
+        ],
+        [
+          -0.54,
+          -0.37,
+          0.26,
+          -0.53,
+          1.0,
+          -0.21
+        ],
+        [
+          0.33,
+          0.04,
+          -0.35,
+          0.41,
+          -0.21,
+          1.0
+        ]
+      ]
+    },
+    "pairs": [
+      {
+        "id": "spend_waits",
+        "title": "Spending and waiting times",
+        "a": "log_spend",
+        "b": "elective_wait_weeks",
+        "a_label": "Spending per person (log)",
+        "b_label": "Surgery wait (weeks)",
+        "between": {
+          "rho": -0.535,
+          "p": 0.002,
+          "ci": [
+            -0.757,
+            -0.229
+          ],
+          "strength": "strong",
+          "sig": true
+        },
+        "within": {
+          "r": 0.4,
+          "ci": [
+            0.324,
+            0.474
+          ],
+          "strength": "moderate",
+          "sig": true
+        },
+        "within_two_way": {
+          "r": -0.003,
+          "ci": [
+            -0.123,
+            0.117
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "sentence": "Between countries: countries with more spending tend to have shorter surgery waits. Rank correlation -0.54 (strong; p = 0.002, 95% range -0.76 to -0.23), so it is clearly different from zero. Within a country over time the link is moderate (+0.40, range +0.32 to +0.47). Once the pandemic swing that hit every country in the same years is removed, it disappears (-0.00), so the over-time link is mostly the shared pandemic rise and fall. The two views point opposite ways. Across countries the pattern is about which countries they are (richer countries differ on both); over time it is mostly the pandemic years."
+      },
+      {
+        "id": "spend_los",
+        "title": "Spending and length of stay",
+        "a": "log_spend",
+        "b": "avg_length_of_stay_days",
+        "a_label": "Spending per person (log)",
+        "b_label": "Length of stay (days)",
+        "between": {
+          "rho": 0.326,
+          "p": 0.069,
+          "ci": [
+            -0.003,
+            0.576
+          ],
+          "strength": "moderate",
+          "sig": false
+        },
+        "within": {
+          "r": 0.014,
+          "ci": [
+            -0.123,
+            0.151
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "within_two_way": {
+          "r": 0.111,
+          "ci": [
+            0.011,
+            0.209
+          ],
+          "strength": "weak",
+          "sig": true
+        },
+        "sentence": "Between countries: countries with more spending tend to have longer stays. Rank correlation +0.33 (moderate; p = 0.069, 95% range -0.00 to +0.58), so it is not clearly different from zero. Within a country over time there is no clear link (+0.01, range -0.12 to +0.15). With the shared pandemic swing removed a small link shows (+0.11, range +0.01 to +0.21), weak and only just clear."
+      },
+      {
+        "id": "burnout_waits",
+        "title": "Workforce pressure (burnout) and waiting times",
+        "a": "burnout_index",
+        "b": "elective_wait_weeks",
+        "a_label": "Staff burnout (0 to 100)",
+        "b_label": "Surgery wait (weeks)",
+        "between": {
+          "rho": -0.374,
+          "p": 0.035,
+          "ci": [
+            -0.64,
+            -0.048
+          ],
+          "strength": "moderate",
+          "sig": true
+        },
+        "within": {
+          "r": 0.757,
+          "ci": [
+            0.7,
+            0.816
+          ],
+          "strength": "strong",
+          "sig": true
+        },
+        "within_two_way": {
+          "r": 0.134,
+          "ci": [
+            -0.047,
+            0.305
+          ],
+          "strength": "weak",
+          "sig": false
+        },
+        "sentence": "Between countries: countries with more burnout tend to have shorter surgery waits. Rank correlation -0.37 (moderate; p = 0.035, 95% range -0.64 to -0.05), so it is clearly different from zero. Within a country over time the link is strong (+0.76, range +0.70 to +0.82). Once the pandemic swing that hit every country in the same years is removed, it disappears (+0.13), so the over-time link is mostly the shared pandemic rise and fall. The two views point opposite ways. Across countries the pattern is about which countries they are (richer countries differ on both); over time it is mostly the pandemic years."
+      },
+      {
+        "id": "vacancy_waits",
+        "title": "Workforce pressure (vacancies) and waiting times",
+        "a": "vacancy_rate_pct",
+        "b": "elective_wait_weeks",
+        "a_label": "Vacant posts (%)",
+        "b_label": "Surgery wait (weeks)",
+        "between": {
+          "rho": 0.261,
+          "p": 0.148,
+          "ci": [
+            -0.05,
+            0.526
+          ],
+          "strength": "weak",
+          "sig": false
+        },
+        "within": {
+          "r": 0.681,
+          "ci": [
+            0.62,
+            0.748
+          ],
+          "strength": "strong",
+          "sig": true
+        },
+        "within_two_way": {
+          "r": 0.174,
+          "ci": [
+            0.034,
+            0.334
+          ],
+          "strength": "weak",
+          "sig": true
+        },
+        "sentence": "Between countries: countries with more vacant posts tend to have longer surgery waits. Rank correlation +0.26 (weak; p = 0.148, 95% range -0.05 to +0.53), so it is not clearly different from zero. Within a country over time the link is strong (+0.68, range +0.62 to +0.75). Removing that shared pandemic swing shrinks it to +0.17 (weak, range +0.03 to +0.33). That small part is still clear, so it is a real but small over-time link."
+      },
+      {
+        "id": "burnout_los",
+        "title": "Workforce pressure (burnout) and length of stay",
+        "a": "burnout_index",
+        "b": "avg_length_of_stay_days",
+        "a_label": "Staff burnout (0 to 100)",
+        "b_label": "Length of stay (days)",
+        "between": {
+          "rho": 0.043,
+          "p": 0.817,
+          "ci": [
+            -0.307,
+            0.423
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "within": {
+          "r": 0.084,
+          "ci": [
+            -0.098,
+            0.218
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "within_two_way": {
+          "r": 0.014,
+          "ci": [
+            -0.135,
+            0.159
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "sentence": "Between countries: no pattern between burnout and length of stay. Rank correlation +0.04 (none; p = 0.817, 95% range -0.31 to +0.42), so it is not clearly different from zero. Within a country over time there is no clear link (+0.08, range -0.10 to +0.22). Removing the shared pandemic swing leaves +0.01, also not clear."
+      },
+      {
+        "id": "vacancy_los",
+        "title": "Workforce pressure (vacancies) and length of stay",
+        "a": "vacancy_rate_pct",
+        "b": "avg_length_of_stay_days",
+        "a_label": "Vacant posts (%)",
+        "b_label": "Length of stay (days)",
+        "between": {
+          "rho": -0.352,
+          "p": 0.048,
+          "ci": [
+            -0.649,
+            0.03
+          ],
+          "strength": "moderate",
+          "sig": false
+        },
+        "within": {
+          "r": 0.041,
+          "ci": [
+            -0.072,
+            0.14
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "within_two_way": {
+          "r": -0.047,
+          "ci": [
+            -0.151,
+            0.076
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "sentence": "Between countries: countries with more vacant posts tend to have shorter stays. Rank correlation -0.35 (moderate; p = 0.048, 95% range -0.65 to +0.03), borderline: p is just under 0.05 but the 95% range touches zero, so we do not count it. Within a country over time there is no clear link (+0.04, range -0.07 to +0.14). Removing the shared pandemic swing leaves -0.05, also not clear."
+      },
+      {
+        "id": "waits_los",
+        "title": "Waiting times and length of stay",
+        "a": "elective_wait_weeks",
+        "b": "avg_length_of_stay_days",
+        "a_label": "Surgery wait (weeks)",
+        "b_label": "Length of stay (days)",
+        "between": {
+          "rho": -0.21,
+          "p": 0.248,
+          "ci": [
+            -0.53,
+            0.156
+          ],
+          "strength": "weak",
+          "sig": false
+        },
+        "within": {
+          "r": 0.081,
+          "ci": [
+            -0.043,
+            0.192
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "within_two_way": {
+          "r": -0.018,
+          "ci": [
+            -0.192,
+            0.197
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "sentence": "Between countries: countries with longer surgery waits tend to have shorter stays. Rank correlation -0.21 (weak; p = 0.248, 95% range -0.53 to +0.16), so it is not clearly different from zero. Within a country over time there is no clear link (+0.08, range -0.04 to +0.19). Removing the shared pandemic swing leaves -0.02, also not clear."
+      },
+      {
+        "id": "spend_burnout",
+        "title": "Spending and workforce pressure (burnout)",
+        "a": "log_spend",
+        "b": "burnout_index",
+        "a_label": "Spending per person (log)",
+        "b_label": "Staff burnout (0 to 100)",
+        "between": {
+          "rho": 0.343,
+          "p": 0.055,
+          "ci": [
+            -0.025,
+            0.647
+          ],
+          "strength": "moderate",
+          "sig": false
+        },
+        "within": {
+          "r": 0.571,
+          "ci": [
+            0.533,
+            0.608
+          ],
+          "strength": "strong",
+          "sig": true
+        },
+        "within_two_way": {
+          "r": 0.085,
+          "ci": [
+            -0.066,
+            0.219
+          ],
+          "strength": "none",
+          "sig": false
+        },
+        "sentence": "Between countries: countries with more spending tend to have more burnout. Rank correlation +0.34 (moderate; p = 0.055, 95% range -0.03 to +0.65), so it is not clearly different from zero. Within a country over time the link is strong (+0.57, range +0.53 to +0.61). Once the pandemic swing that hit every country in the same years is removed, it disappears (+0.09), so the over-time link is mostly the shared pandemic rise and fall."
+      },
+      {
+        "id": "spend_vacancy",
+        "title": "Spending and workforce pressure (vacancies)",
+        "a": "log_spend",
+        "b": "vacancy_rate_pct",
+        "a_label": "Spending per person (log)",
+        "b_label": "Vacant posts (%)",
+        "between": {
+          "rho": -0.601,
+          "p": 0.0,
+          "ci": [
+            -0.779,
+            -0.313
+          ],
+          "strength": "strong",
+          "sig": true
+        },
+        "within": {
+          "r": 0.478,
+          "ci": [
+            0.427,
+            0.533
+          ],
+          "strength": "moderate",
+          "sig": true
+        },
+        "within_two_way": {
+          "r": 0.146,
+          "ci": [
+            0.0,
+            0.261
+          ],
+          "strength": "weak",
+          "sig": true
+        },
+        "sentence": "Between countries: countries with more spending tend to have fewer vacant posts. Rank correlation -0.60 (strong; p < 0.001, 95% range -0.78 to -0.31), so it is clearly different from zero. Within a country over time the link is moderate (+0.48, range +0.43 to +0.53). Removing that shared pandemic swing shrinks it to +0.15 (weak, range +0.00 to +0.26). That small part is still clear, so it is a real but small over-time link. The two views point opposite ways. Across countries the pattern is about which countries they are (richer countries differ on both); over time it is mostly the pandemic years."
+      }
+    ],
+    "scatters": [
+      {
+        "pair": "spend_vacancy",
+        "title": "Spending and workforce pressure (vacancies)",
+        "x_label": "Spending per person (USD)",
+        "y_label": "Vacant posts (%)",
+        "log_x": true,
+        "rho": -0.601,
+        "points": [
+          {
+            "country": "Australia",
+            "x": 6600.884,
+            "y": 9.121,
+            "income_group": "High income"
+          },
+          {
+            "country": "Austria",
+            "x": 6128.761,
+            "y": 6.496,
+            "income_group": "High income"
+          },
+          {
+            "country": "Brazil",
+            "x": 955.982,
+            "y": 9.113,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Canada",
+            "x": 5777.945,
+            "y": 7.303,
+            "income_group": "High income"
+          },
+          {
+            "country": "China",
+            "x": 571.761,
+            "y": 13.154,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Denmark",
+            "x": 7020.961,
+            "y": 6.018,
+            "income_group": "High income"
+          },
+          {
+            "country": "Egypt",
+            "x": 125.386,
+            "y": 11.131,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Ethiopia",
+            "x": 26.454,
+            "y": 11.041,
+            "income_group": "Low income"
+          },
+          {
+            "country": "Finland",
+            "x": 5270.762,
+            "y": 9.828,
+            "income_group": "High income"
+          },
+          {
+            "country": "France",
+            "x": 5411.914,
+            "y": 8.815,
+            "income_group": "High income"
+          },
+          {
+            "country": "Germany",
+            "x": 6167.096,
+            "y": 7.681,
+            "income_group": "High income"
+          },
+          {
+            "country": "India",
+            "x": 63.586,
+            "y": 11.9,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Ireland",
+            "x": 6220.838,
+            "y": 7.913,
+            "income_group": "High income"
+          },
+          {
+            "country": "Italy",
+            "x": 3458.493,
+            "y": 7.421,
+            "income_group": "High income"
+          },
+          {
+            "country": "Japan",
+            "x": 4854.275,
+            "y": 7.476,
+            "income_group": "High income"
+          },
+          {
+            "country": "Kenya",
+            "x": 85.736,
+            "y": 9.333,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Malawi",
+            "x": 41.632,
+            "y": 12.511,
+            "income_group": "Low income"
+          },
+          {
+            "country": "Mexico",
+            "x": 603.518,
+            "y": 9.877,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Netherlands",
+            "x": 5918.484,
+            "y": 8.259,
+            "income_group": "High income"
+          },
+          {
+            "country": "New Zealand",
+            "x": 4121.007,
+            "y": 7.164,
+            "income_group": "High income"
+          },
+          {
+            "country": "Nigeria",
+            "x": 71.143,
+            "y": 7.816,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Norway",
+            "x": 9354.523,
+            "y": 7.955,
+            "income_group": "High income"
+          },
+          {
+            "country": "Rwanda",
+            "x": 47.846,
+            "y": 11.636,
+            "income_group": "Low income"
+          },
+          {
+            "country": "South Africa",
+            "x": 614.221,
+            "y": 8.419,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "South Korea",
+            "x": 2828.621,
+            "y": 6.712,
+            "income_group": "High income"
+          },
+          {
+            "country": "Spain",
+            "x": 3145.605,
+            "y": 7.416,
+            "income_group": "High income"
+          },
+          {
+            "country": "Sweden",
+            "x": 6701.096,
+            "y": 8.694,
+            "income_group": "High income"
+          },
+          {
+            "country": "Switzerland",
+            "x": 10772.177,
+            "y": 7.127,
+            "income_group": "High income"
+          },
+          {
+            "country": "Türkiye",
+            "x": 429.471,
+            "y": 8.91,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Uganda",
+            "x": 36.057,
+            "y": 9.927,
+            "income_group": "Low income"
+          },
+          {
+            "country": "United Kingdom",
+            "x": 4758.442,
+            "y": 12.776,
+            "income_group": "High income"
+          },
+          {
+            "country": "United States",
+            "x": 11616.579,
+            "y": 7.513,
+            "income_group": "High income"
+          }
+        ]
+      },
+      {
+        "pair": "spend_waits",
+        "title": "Spending and waiting times",
+        "x_label": "Spending per person (USD)",
+        "y_label": "Surgery wait (weeks)",
+        "log_x": true,
+        "rho": -0.535,
+        "points": [
+          {
+            "country": "Australia",
+            "x": 6600.884,
+            "y": 10.62,
+            "income_group": "High income"
+          },
+          {
+            "country": "Austria",
+            "x": 6128.761,
+            "y": 11.538,
+            "income_group": "High income"
+          },
+          {
+            "country": "Brazil",
+            "x": 955.982,
+            "y": 17.239,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Canada",
+            "x": 5777.945,
+            "y": 10.397,
+            "income_group": "High income"
+          },
+          {
+            "country": "China",
+            "x": 571.761,
+            "y": 11.351,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Denmark",
+            "x": 7020.961,
+            "y": 10.958,
+            "income_group": "High income"
+          },
+          {
+            "country": "Egypt",
+            "x": 125.386,
+            "y": 9.732,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Ethiopia",
+            "x": 26.454,
+            "y": 16.294,
+            "income_group": "Low income"
+          },
+          {
+            "country": "Finland",
+            "x": 5270.762,
+            "y": 9.603,
+            "income_group": "High income"
+          },
+          {
+            "country": "France",
+            "x": 5411.914,
+            "y": 19.161,
+            "income_group": "High income"
+          },
+          {
+            "country": "Germany",
+            "x": 6167.096,
+            "y": 12.191,
+            "income_group": "High income"
+          },
+          {
+            "country": "India",
+            "x": 63.586,
+            "y": 14.881,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Ireland",
+            "x": 6220.838,
+            "y": 11.636,
+            "income_group": "High income"
+          },
+          {
+            "country": "Italy",
+            "x": 3458.493,
+            "y": 14.75,
+            "income_group": "High income"
+          },
+          {
+            "country": "Japan",
+            "x": 4854.275,
+            "y": 10.414,
+            "income_group": "High income"
+          },
+          {
+            "country": "Kenya",
+            "x": 85.736,
+            "y": 14.983,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Malawi",
+            "x": 41.632,
+            "y": 16.127,
+            "income_group": "Low income"
+          },
+          {
+            "country": "Mexico",
+            "x": 603.518,
+            "y": 13.671,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Netherlands",
+            "x": 5918.484,
+            "y": 15.368,
+            "income_group": "High income"
+          },
+          {
+            "country": "New Zealand",
+            "x": 4121.007,
+            "y": 7.01,
+            "income_group": "High income"
+          },
+          {
+            "country": "Nigeria",
+            "x": 71.143,
+            "y": 14.415,
+            "income_group": "Lower middle income"
+          },
+          {
+            "country": "Norway",
+            "x": 9354.523,
+            "y": 9.309,
+            "income_group": "High income"
+          },
+          {
+            "country": "Rwanda",
+            "x": 47.846,
+            "y": 11.436,
+            "income_group": "Low income"
+          },
+          {
+            "country": "South Africa",
+            "x": 614.221,
+            "y": 20.296,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "South Korea",
+            "x": 2828.621,
+            "y": 14.397,
+            "income_group": "High income"
+          },
+          {
+            "country": "Spain",
+            "x": 3145.605,
+            "y": 12.858,
+            "income_group": "High income"
+          },
+          {
+            "country": "Sweden",
+            "x": 6701.096,
+            "y": 10.301,
+            "income_group": "High income"
+          },
+          {
+            "country": "Switzerland",
+            "x": 10772.177,
+            "y": 11.743,
+            "income_group": "High income"
+          },
+          {
+            "country": "Türkiye",
+            "x": 429.471,
+            "y": 15.516,
+            "income_group": "Upper middle income"
+          },
+          {
+            "country": "Uganda",
+            "x": 36.057,
+            "y": 15.112,
+            "income_group": "Low income"
+          },
+          {
+            "country": "United Kingdom",
+            "x": 4758.442,
+            "y": 12.442,
+            "income_group": "High income"
+          },
+          {
+            "country": "United States",
+            "x": 11616.579,
+            "y": 8.302,
+            "income_group": "High income"
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "pairs": 9,
+      "between_clear": 3,
+      "within_clear": 5,
+      "within_two_way_clear": 3
+    }
+  },
+  "B": {
+    "order": [
+      "Recovered",
+      "Partly recovered",
+      "Not recovered"
+    ],
+    "counts": {
+      "Recovered": 6,
+      "Partly recovered": 14,
+      "Not recovered": 12
+    },
+    "groups": [
+      {
+        "factor": "health_spend_per_capita_usd",
+        "label": "Spending per person (USD)",
+        "medians": {
+          "Recovered": 6434.096,
+          "Partly recovered": 587.639,
+          "Not recovered": 5085.178
+        },
+        "p": 0.014
+      },
+      {
+        "factor": "doctors_per_1000",
+        "label": "Doctors per 1,000",
+        "medians": {
+          "Recovered": 4.431,
+          "Partly recovered": 1.428,
+          "Not recovered": 3.199
+        },
+        "p": 0.002
+      },
+      {
+        "factor": "nurses_per_1000",
+        "label": "Nurses per 1,000",
+        "medians": {
+          "Recovered": 12.887,
+          "Partly recovered": 2.97,
+          "Not recovered": 8.027
+        },
+        "p": 0.015
+      },
+      {
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "medians": {
+          "Recovered": 3.079,
+          "Partly recovered": 1.751,
+          "Not recovered": 2.818
+        },
+        "p": 0.339
+      },
+      {
+        "factor": "burnout_pre",
+        "label": "Burnout before COVID (2018 to 2019)",
+        "medians": {
+          "Recovered": 59.241,
+          "Partly recovered": 58.067,
+          "Not recovered": 59.211
+        },
+        "p": 0.243
+      },
+      {
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "medians": {
+          "Recovered": -9.725,
+          "Partly recovered": -8.637,
+          "Not recovered": -7.68
+        },
+        "p": 0.096
+      },
+      {
+        "factor": "vacancy_change_22_24",
+        "label": "Vacancy change 2022 to 2024 (points)",
+        "medians": {
+          "Recovered": -2.623,
+          "Partly recovered": -3.345,
+          "Not recovered": -2.764
+        },
+        "p": 0.208
+      },
+      {
+        "factor": "shock_wait_pct",
+        "label": "Size of the COVID wait shock (%)",
+        "medians": {
+          "Recovered": 56.267,
+          "Partly recovered": 57.534,
+          "Not recovered": 79.036
+        },
+        "p": 0.0
+      },
+      {
+        "factor": "gap_wait_pct",
+        "label": "Wait still above pre-COVID (%)",
+        "medians": {
+          "Recovered": 1.336,
+          "Partly recovered": 32.222,
+          "Not recovered": 44.344
+        },
+        "p": 0.0
+      },
+      {
+        "factor": "wait_recovered_pct",
+        "label": "Share of the wait rise undone (%)",
+        "medians": {
+          "Recovered": 97.63,
+          "Partly recovered": 42.084,
+          "Not recovered": 43.922
+        },
+        "p": 0.011
+      }
+    ],
+    "categorical": {
+      "income_group": {
+        "rows": [
+          "High income",
+          "Low income",
+          "Lower middle income",
+          "Upper middle income"
+        ],
+        "cols": [
+          "Recovered",
+          "Partly recovered",
+          "Not recovered"
+        ],
+        "counts": [
+          [
+            6,
+            4,
+            9
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ]
+      },
+      "healthcare_model": {
+        "rows": [
+          "Beveridge",
+          "Bismarck",
+          "National Health Insurance",
+          "Out-of-Pocket Led",
+          "Private Insurance Led"
+        ],
+        "cols": [
+          "Recovered",
+          "Partly recovered",
+          "Not recovered"
+        ],
+        "counts": [
+          [
+            5,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "categorical_p_on_gap": {
+      "income_group": 0.981,
+      "healthcare_model": 0.879
+    },
+    "screen": [
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "log_spend",
+        "label": "Spending per person (log)",
+        "rho": -0.108,
+        "p": 0.556,
+        "ci": [
+          -0.449,
+          0.25
+        ],
+        "strength": "weak",
+        "q": 0.741,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "doctors_per_1000",
+        "label": "Doctors per 1,000",
+        "rho": -0.188,
+        "p": 0.302,
+        "ci": [
+          -0.54,
+          0.2
+        ],
+        "strength": "weak",
+        "q": 0.603,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "nurses_per_1000",
+        "label": "Nurses per 1,000",
+        "rho": -0.208,
+        "p": 0.253,
+        "ci": [
+          -0.531,
+          0.199
+        ],
+        "strength": "weak",
+        "q": 0.603,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "rho": -0.109,
+        "p": 0.552,
+        "ci": [
+          -0.417,
+          0.25
+        ],
+        "strength": "weak",
+        "q": 0.741,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "burnout_pre",
+        "label": "Burnout before COVID (2018 to 2019)",
+        "rho": 0.004,
+        "p": 0.983,
+        "ci": [
+          -0.337,
+          0.375
+        ],
+        "strength": "none",
+        "q": 0.983,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "rho": 0.293,
+        "p": 0.104,
+        "ci": [
+          -0.044,
+          0.615
+        ],
+        "strength": "weak",
+        "q": 0.417,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "vacancy_change_22_24",
+        "label": "Vacancy change 2022 to 2024 (points)",
+        "rho": 0.05,
+        "p": 0.786,
+        "ci": [
+          -0.321,
+          0.409
+        ],
+        "strength": "none",
+        "q": 0.899,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "gap_wait_pct",
+        "factor": "shock_wait_pct",
+        "label": "Size of the COVID wait shock (%)",
+        "rho": 0.7,
+        "p": 0.0,
+        "ci": [
+          0.342,
+          0.928
+        ],
+        "strength": "strong",
+        "q": 0.0,
+        "sig_after_correction": true
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "log_spend",
+        "label": "Spending per person (log)",
+        "rho": 0.317,
+        "p": 0.077,
+        "ci": [
+          -0.016,
+          0.581
+        ],
+        "strength": "moderate",
+        "q": 0.249,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "doctors_per_1000",
+        "label": "Doctors per 1,000",
+        "rho": 0.287,
+        "p": 0.111,
+        "ci": [
+          -0.071,
+          0.596
+        ],
+        "strength": "weak",
+        "q": 0.249,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "nurses_per_1000",
+        "label": "Nurses per 1,000",
+        "rho": 0.277,
+        "p": 0.125,
+        "ci": [
+          -0.092,
+          0.585
+        ],
+        "strength": "weak",
+        "q": 0.249,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "rho": 0.003,
+        "p": 0.986,
+        "ci": [
+          -0.353,
+          0.406
+        ],
+        "strength": "none",
+        "q": 0.986,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "burnout_pre",
+        "label": "Burnout before COVID (2018 to 2019)",
+        "rho": 0.139,
+        "p": 0.447,
+        "ci": [
+          -0.233,
+          0.495
+        ],
+        "strength": "weak",
+        "q": 0.585,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "rho": -0.12,
+        "p": 0.512,
+        "ci": [
+          -0.477,
+          0.273
+        ],
+        "strength": "weak",
+        "q": 0.585,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "vacancy_change_22_24",
+        "label": "Vacancy change 2022 to 2024 (points)",
+        "rho": 0.236,
+        "p": 0.193,
+        "ci": [
+          -0.14,
+          0.536
+        ],
+        "strength": "weak",
+        "q": 0.309,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "wait_recovered_pct",
+        "factor": "shock_wait_pct",
+        "label": "Size of the COVID wait shock (%)",
+        "rho": 0.454,
+        "p": 0.009,
+        "ci": [
+          0.081,
+          0.731
+        ],
+        "strength": "moderate",
+        "q": 0.073,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "log_spend",
+        "label": "Spending per person (log)",
+        "rho": 0.108,
+        "p": 0.556,
+        "ci": [
+          -0.25,
+          0.449
+        ],
+        "strength": "weak",
+        "q": 0.741,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "doctors_per_1000",
+        "label": "Doctors per 1,000",
+        "rho": 0.188,
+        "p": 0.302,
+        "ci": [
+          -0.2,
+          0.54
+        ],
+        "strength": "weak",
+        "q": 0.603,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "nurses_per_1000",
+        "label": "Nurses per 1,000",
+        "rho": 0.208,
+        "p": 0.253,
+        "ci": [
+          -0.199,
+          0.531
+        ],
+        "strength": "weak",
+        "q": 0.603,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "rho": 0.109,
+        "p": 0.552,
+        "ci": [
+          -0.25,
+          0.417
+        ],
+        "strength": "weak",
+        "q": 0.741,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "burnout_pre",
+        "label": "Burnout before COVID (2018 to 2019)",
+        "rho": -0.004,
+        "p": 0.983,
+        "ci": [
+          -0.375,
+          0.337
+        ],
+        "strength": "none",
+        "q": 0.983,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "rho": -0.293,
+        "p": 0.104,
+        "ci": [
+          -0.615,
+          0.044
+        ],
+        "strength": "weak",
+        "q": 0.417,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "vacancy_change_22_24",
+        "label": "Vacancy change 2022 to 2024 (points)",
+        "rho": -0.05,
+        "p": 0.786,
+        "ci": [
+          -0.409,
+          0.321
+        ],
+        "strength": "none",
+        "q": 0.899,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "recovery_score",
+        "factor": "shock_wait_pct",
+        "label": "Size of the COVID wait shock (%)",
+        "rho": -0.7,
+        "p": 0.0,
+        "ci": [
+          -0.928,
+          -0.342
+        ],
+        "strength": "strong",
+        "q": 0.0,
+        "sig_after_correction": true
+      }
+    ],
+    "model_gap": {
+      "target": "gap_wait_pct",
+      "features": [
+        "shock_wait_pct",
+        "log_spend",
+        "staff_per_1000",
+        "burnout_change_22_24",
+        "vacancy_change_22_24"
+      ],
+      "n": 32,
+      "r2_in_sample": 0.521,
+      "r2_leave_one_out": 0.28,
+      "coefs": [
+        {
+          "key": "staff_per_1000",
+          "label": "Doctors + nurses per 1,000",
+          "coef_per_sd": -15.917,
+          "ci": [
+            -31.432,
+            -0.918
+          ],
+          "sig": true
+        },
+        {
+          "key": "log_spend",
+          "label": "Spending per person (log)",
+          "coef_per_sd": 15.185,
+          "ci": [
+            0.215,
+            30.737
+          ],
+          "sig": true
+        },
+        {
+          "key": "shock_wait_pct",
+          "label": "Size of the COVID wait shock (%)",
+          "coef_per_sd": 11.348,
+          "ci": [
+            2.854,
+            18.394
+          ],
+          "sig": true
+        },
+        {
+          "key": "burnout_change_22_24",
+          "label": "Burnout change 2022 to 2024 (points)",
+          "coef_per_sd": 8.954,
+          "ci": [
+            -0.224,
+            19.414
+          ],
+          "sig": false
+        },
+        {
+          "key": "vacancy_change_22_24",
+          "label": "Vacancy change 2022 to 2024 (points)",
+          "coef_per_sd": -7.602,
+          "ci": [
+            -16.817,
+            -0.73
+          ],
+          "sig": true
+        }
+      ]
+    },
+    "model_gap_without_shock": {
+      "target": "gap_wait_pct",
+      "features": [
+        "log_spend",
+        "staff_per_1000",
+        "burnout_change_22_24",
+        "vacancy_change_22_24"
+      ],
+      "n": 32,
+      "r2_in_sample": 0.242,
+      "r2_leave_one_out": 0.038,
+      "coefs": [
+        {
+          "key": "staff_per_1000",
+          "label": "Doctors + nurses per 1,000",
+          "coef_per_sd": -13.907,
+          "ci": [
+            -30.086,
+            2.686
+          ],
+          "sig": false
+        },
+        {
+          "key": "log_spend",
+          "label": "Spending per person (log)",
+          "coef_per_sd": 13.537,
+          "ci": [
+            -6.882,
+            31.073
+          ],
+          "sig": false
+        },
+        {
+          "key": "burnout_change_22_24",
+          "label": "Burnout change 2022 to 2024 (points)",
+          "coef_per_sd": 8.952,
+          "ci": [
+            -1.909,
+            19.474
+          ],
+          "sig": false
+        },
+        {
+          "key": "vacancy_change_22_24",
+          "label": "Vacancy change 2022 to 2024 (points)",
+          "coef_per_sd": -5.926,
+          "ci": [
+            -16.17,
+            6.415
+          ],
+          "sig": false
+        }
+      ]
+    },
+    "model_share_undone": {
+      "target": "wait_recovered_pct",
+      "features": [
+        "shock_wait_pct",
+        "log_spend",
+        "staff_per_1000",
+        "burnout_change_22_24",
+        "vacancy_change_22_24"
+      ],
+      "n": 32,
+      "r2_in_sample": 0.393,
+      "r2_leave_one_out": 0.13,
+      "coefs": [
+        {
+          "key": "staff_per_1000",
+          "label": "Doctors + nurses per 1,000",
+          "coef_per_sd": 28.824,
+          "ci": [
+            3.162,
+            54.244
+          ],
+          "sig": true
+        },
+        {
+          "key": "log_spend",
+          "label": "Spending per person (log)",
+          "coef_per_sd": -28.593,
+          "ci": [
+            -51.918,
+            -4.418
+          ],
+          "sig": true
+        },
+        {
+          "key": "burnout_change_22_24",
+          "label": "Burnout change 2022 to 2024 (points)",
+          "coef_per_sd": -10.652,
+          "ci": [
+            -26.649,
+            3.729
+          ],
+          "sig": false
+        },
+        {
+          "key": "vacancy_change_22_24",
+          "label": "Vacancy change 2022 to 2024 (points)",
+          "coef_per_sd": 9.973,
+          "ci": [
+            -0.758,
+            23.308
+          ],
+          "sig": false
+        },
+        {
+          "key": "shock_wait_pct",
+          "label": "Size of the COVID wait shock (%)",
+          "coef_per_sd": 8.948,
+          "ci": [
+            -0.509,
+            17.027
+          ],
+          "sig": false
+        }
+      ]
+    },
+    "sd_gap_wait_pct": 21.209,
+    "sentences": [
+      "The size of the hit decides most of it. Countries whose surgery waits rose most during the acute pandemic are still furthest above their pre-COVID wait (rank correlation +0.70, strong, p < 0.001). That is an association, and part of it is built in: both numbers are measured against the same pre-COVID wait.",
+      "Countries hit harder also undid a larger share of their rise (+0.45, p = 0.009), but not enough to close the bigger gap.",
+      "No other factor is clearly linked to the remaining gap once we allow for testing many at once. The next strongest are burnout change 2022 to 2024 (+0.29, p = 0.104) and nurses per 1,000 (-0.21, p = 0.253), both weak and could be chance.",
+      "On the wider recovery score (waits, emergency 4-hour and ICU together), size of the covid wait shock (-0.70) stand out.",
+      "A small model with five factors (shock size, spending, doctors + nurses, burnout change, vacancy change) explains 28% of the remaining gap in countries it had not seen (leave-one-out; 52% on its own data). Without the shock size the other four explain 4%: resources and staff pressure add almost nothing once the size of the hit is known."
+    ]
+  },
+  "C": {
+    "order": [
+      "Top third",
+      "Bottom third"
+    ],
+    "members": {
+      "Top third": [
+        "Canada",
+        "Finland",
+        "Japan",
+        "Mexico",
+        "New Zealand",
+        "Norway",
+        "Rwanda",
+        "South Africa",
+        "Türkiye",
+        "Uganda",
+        "United States"
+      ],
+      "Middle third": [
+        "Egypt",
+        "Germany",
+        "India",
+        "Ireland",
+        "Kenya",
+        "Nigeria",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "United Kingdom"
+      ],
+      "Bottom third": [
+        "Australia",
+        "Austria",
+        "Brazil",
+        "China",
+        "Denmark",
+        "Ethiopia",
+        "France",
+        "Italy",
+        "Malawi",
+        "Netherlands",
+        "South Korea"
+      ]
+    },
+    "groups": [
+      {
+        "factor": "nurses_per_doctor",
+        "label": "Nurses per doctor",
+        "medians": {
+          "Top third": 4.251,
+          "Bottom third": 2.981
+        },
+        "p": 0.293
+      },
+      {
+        "factor": "vacancy_rate_pct",
+        "label": "Vacant posts (%)",
+        "medians": {
+          "Top third": 8.419,
+          "Bottom third": 8.815
+        },
+        "p": 0.948
+      },
+      {
+        "factor": "burnout_index",
+        "label": "Staff burnout (0 to 100)",
+        "medians": {
+          "Top third": 64.914,
+          "Bottom third": 64.356
+        },
+        "p": 0.393
+      },
+      {
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "medians": {
+          "Top third": -7.82,
+          "Bottom third": -9.455
+        },
+        "p": 0.076
+      },
+      {
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "medians": {
+          "Top third": 2.636,
+          "Bottom third": 3.194
+        },
+        "p": 0.264
+      },
+      {
+        "factor": "avg_length_of_stay_days",
+        "label": "Length of stay (days)",
+        "medians": {
+          "Top third": 5.294,
+          "Bottom third": 5.474
+        },
+        "p": 0.189
+      }
+    ],
+    "categorical": {
+      "income_group": {
+        "rows": [
+          "High income",
+          "Low income",
+          "Lower middle income",
+          "Upper middle income"
+        ],
+        "cols": [
+          "Top third",
+          "Middle third",
+          "Bottom third"
+        ],
+        "counts": [
+          [
+            6,
+            6,
+            7
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            3,
+            0,
+            2
+          ]
+        ]
+      },
+      "healthcare_model": {
+        "rows": [
+          "Beveridge",
+          "Bismarck",
+          "National Health Insurance",
+          "Out-of-Pocket Led",
+          "Private Insurance Led"
+        ],
+        "cols": [
+          "Top third",
+          "Middle third",
+          "Bottom third"
+        ],
+        "counts": [
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "categorical_p": {
+      "income_group": 0.999,
+      "healthcare_model": 0.77
+    },
+    "screen": [
+      {
+        "outcome": "efficiency_resid",
+        "factor": "nurses_per_doctor",
+        "label": "Nurses per doctor",
+        "rho": 0.128,
+        "p": 0.486,
+        "ci": [
+          -0.205,
+          0.459
+        ],
+        "strength": "weak",
+        "q": 0.584,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "efficiency_resid",
+        "factor": "vacancy_rate_pct",
+        "label": "Vacant posts (%)",
+        "rho": 0.028,
+        "p": 0.879,
+        "ci": [
+          -0.323,
+          0.393
+        ],
+        "strength": "none",
+        "q": 0.879,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "efficiency_resid",
+        "factor": "burnout_index",
+        "label": "Staff burnout (0 to 100)",
+        "rho": 0.235,
+        "p": 0.196,
+        "ci": [
+          -0.154,
+          0.56
+        ],
+        "strength": "weak",
+        "q": 0.43,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "efficiency_resid",
+        "factor": "burnout_change_22_24",
+        "label": "Burnout change 2022 to 2024 (points)",
+        "rho": 0.341,
+        "p": 0.056,
+        "ci": [
+          -0.025,
+          0.637
+        ],
+        "strength": "moderate",
+        "q": 0.339,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "efficiency_resid",
+        "factor": "beds_per_1000",
+        "label": "Beds per 1,000",
+        "rho": -0.163,
+        "p": 0.373,
+        "ci": [
+          -0.518,
+          0.183
+        ],
+        "strength": "weak",
+        "q": 0.56,
+        "sig_after_correction": false
+      },
+      {
+        "outcome": "efficiency_resid",
+        "factor": "avg_length_of_stay_days",
+        "label": "Length of stay (days)",
+        "rho": -0.225,
+        "p": 0.215,
+        "ci": [
+          -0.567,
+          0.125
+        ],
+        "strength": "weak",
+        "q": 0.43,
+        "sig_after_correction": false
+      }
+    ],
+    "model": {
+      "target": "efficiency_resid",
+      "features": [
+        "nurses_per_doctor",
+        "vacancy_rate_pct",
+        "burnout_index",
+        "beds_per_1000",
+        "avg_length_of_stay_days"
+      ],
+      "n": 32,
+      "r2_in_sample": 0.088,
+      "r2_leave_one_out": -0.397,
+      "coefs": [
+        {
+          "key": "avg_length_of_stay_days",
+          "label": "Length of stay (days)",
+          "coef_per_sd": -0.973,
+          "ci": [
+            -5.35,
+            3.345
+          ],
+          "sig": false
+        },
+        {
+          "key": "burnout_index",
+          "label": "Staff burnout (0 to 100)",
+          "coef_per_sd": 0.845,
+          "ci": [
+            -1.312,
+            2.622
+          ],
+          "sig": false
+        },
+        {
+          "key": "nurses_per_doctor",
+          "label": "Nurses per doctor",
+          "coef_per_sd": 0.278,
+          "ci": [
+            -1.902,
+            2.003
+          ],
+          "sig": false
+        },
+        {
+          "key": "vacancy_rate_pct",
+          "label": "Vacant posts (%)",
+          "coef_per_sd": -0.233,
+          "ci": [
+            -1.921,
+            1.769
+          ],
+          "sig": false
+        },
+        {
+          "key": "beds_per_1000",
+          "label": "Beds per 1,000",
+          "coef_per_sd": 0.078,
+          "ci": [
+            -3.98,
+            4.605
+          ],
+          "sig": false
+        }
+      ]
+    },
+    "sentences": [
+      "The other factors show no clear link to efficiency (rank correlations): burnout change 2022 to 2024 +0.34, staff burnout +0.23, length of stay -0.23, beds per 1,000 -0.16, nurses per doctor +0.13, vacant posts +0.03.",
+      "Income group and healthcare model do not separate efficient from inefficient countries (group test p = 1.00 and 0.77). That is partly by design: efficiency already compares each country with its income-group peers.",
+      "A small model with five factors (staff mix, vacancies, burnout, beds, length of stay) does worse than simply guessing the average for countries it had not seen (leave-one-out R² -0.40), and fits only 9% even on its own data. This is a tested null: what makes a country efficient here is not in these columns."
+    ]
+  },
+  "settings": {
+    "bootstrap_resamples": 2000,
+    "seed": 7,
+    "strength_words": "none below 0.1, weak 0.1 to 0.3, moderate 0.3 to 0.5, strong 0.5 and above"
+  }
+}

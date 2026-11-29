@@ -1,0 +1,175 @@
+{
+  "_note": "Outside figures used by the 'What to do' page. The dataset has no occupancy, supply, waste, energy, carbon or cost columns. Each factor is applied only to the income groups listed under applies_to; any other income group shows 'no published figure found'. Every value was read from the source on 2026-11-28.",
+  "bed_occupancy_pct": [
+    {
+      "value": 72.0,
+      "unit": "% of curative (acute) care beds occupied",
+      "covers": "Average occupancy rate of curative (acute) care beds across 29 OECD countries with comparable data, 2023",
+      "applies_to": [
+        "High income",
+        "Upper middle income"
+      ],
+      "mapping_note": "Applied to high income directly. Applied to upper middle income because the OECD average includes Mexico and Türkiye, two upper middle income members; no figure covering Brazil, China or South Africa was found.",
+      "source_title": "Health at a Glance 2025: OECD Indicators, 'Hospital beds and occupancy'",
+      "publisher": "OECD",
+      "year": 2025,
+      "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/hospital-beds-and-occupancy_152d839e.html",
+      "quote": "In 2023, the average bed occupancy rate was 72%, but the rate was higher than 85% in 2 of the 29 OECD countries with comparable data: Ireland and Canada (Figure 5.20).",
+      "cite": "OECD Health at a Glance 2025",
+      "short_unit": "%"
+    },
+    {
+      "value": 42.14,
+      "unit": "% of beds occupied",
+      "covers": "Mean bed occupancy of three teaching hospitals in Southeast Nigeria, 2010 to 2016",
+      "applies_to": [
+        "Lower middle income",
+        "Low income"
+      ],
+      "mapping_note": "A Nigerian study, applied to lower middle and low income countries because no pooled figure for these income groups was found. Teaching hospitals only; the same paper cites Ugandan hospital studies at 49.35% and 78.8%.",
+      "source_title": "Is bed turnover rate a good metric for hospital scale efficiency? A measure of resource utilization rate for hospitals in Southeast Nigeria",
+      "publisher": "Cost Effectiveness and Resource Allocation 18:21 (Aloh, Onwujekwe, Aloh, Nweke)",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7329453/",
+      "quote": "The hospitals' mean bed occupancy rate was as low as 42.14%, far below standard benchmark of 80-85%. (Abstract, Results; Table 2 mean row)",
+      "cite": "Aloh et al., Nigeria",
+      "short_unit": "%"
+    }
+  ],
+  "hazardous_waste_kg_per_bed_day": [
+    {
+      "value": 0.5,
+      "unit": "kg of hazardous health-care waste per hospital bed per day",
+      "covers": "Average hazardous waste (infectious, chemical, radioactive) per hospital bed per day in high-income countries; WHO gives it as 'up to 0.5 kg'",
+      "applies_to": [
+        "High income"
+      ],
+      "source_title": "Health-care waste (fact sheet)",
+      "publisher": "World Health Organization",
+      "year": 2024,
+      "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+      "quote": "High-income countries generate on average up to 0.5 kg of hazardous waste per hospital bed per day; while low-income countries generate on average 0.2 kg.",
+      "cite": "WHO",
+      "short_unit": "kg"
+    },
+    {
+      "value": 0.2,
+      "unit": "kg of hazardous health-care waste per hospital bed per day",
+      "covers": "Average hazardous waste per hospital bed per day in low-income countries",
+      "applies_to": [
+        "Low income"
+      ],
+      "source_title": "Health-care waste (fact sheet)",
+      "publisher": "World Health Organization",
+      "year": 2024,
+      "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+      "quote": "High-income countries generate on average up to 0.5 kg of hazardous waste per hospital bed per day; while low-income countries generate on average 0.2 kg.",
+      "cite": "WHO",
+      "short_unit": "kg"
+    }
+  ],
+  "energy_kwh_per_bed_day": [
+    {
+      "value": 73.9,
+      "unit": "kWh of building energy per bed-day (electricity plus natural gas)",
+      "covers": "Regular (non-ICU) acute inpatient unit, 49 beds, large private tertiary hospital in Brooklyn, New York; energy allocated by staffing",
+      "derivation": "40 kWh electricity + 122 MJ natural gas / 3.6 MJ per kWh (= 33.9 kWh) = 73.9 kWh. The 0.9 L of fuel oil per bed-day is left out.",
+      "applies_to": [
+        "High income"
+      ],
+      "mapping_note": "One US hospital, applied to high income only. No per bed-day energy figure for middle or low income countries was found (India's national survey reports per-bed ranges only).",
+      "source_title": "Environmental footprint of regular and intensive inpatient care in a large US hospital",
+      "publisher": "The International Journal of Life Cycle Assessment (Prasad, Joshi, Lighter et al.), doi:10.1007/s11367-021-01998-8",
+      "year": 2021,
+      "url": "https://networks.sustainablehealthcare.org.uk/sites/default/files/resources/JLCA%20-%20Prasad%20GHGs%20in%20Inpatient%20Unit.pdf",
+      "quote": "By the staffing allocation, this results in approximately 40 kWh electricity, 122 MJ natural gas, 0.9 L of fuel oil, and 0.3 m3 of water per bed day (Table 4). (Section 2.2.1)",
+      "cite": "Prasad et al., US hospital",
+      "short_unit": "kWh"
+    }
+  ],
+  "carbon_kg_co2e_per_bed_day": [
+    {
+      "value": 45.0,
+      "unit": "kg CO2e per bed-day (life cycle: energy, food, consumables, waste, medical gases)",
+      "covers": "Regular (non-ICU) acute inpatient unit in a large US hospital; staff allocation",
+      "applies_to": [
+        "High income"
+      ],
+      "mapping_note": "One US hospital, applied to high income only. A carbon figure depends heavily on the electricity grid; no per bed-day figure for middle or low income countries was found.",
+      "source_title": "Environmental footprint of regular and intensive inpatient care in a large US hospital",
+      "publisher": "The International Journal of Life Cycle Assessment (Prasad, Joshi, Lighter et al.), doi:10.1007/s11367-021-01998-8",
+      "year": 2021,
+      "url": "https://networks.sustainablehealthcare.org.uk/sites/default/files/resources/JLCA%20-%20Prasad%20GHGs%20in%20Inpatient%20Unit.pdf",
+      "quote": "An acute care unit generates 5.5 kg of solid waste and 45 kg CO2-e per hospitalization day. (Abstract, Results and discussion)",
+      "cite": "Prasad et al., US hospital",
+      "short_unit": "kg CO2e"
+    }
+  ],
+  "supplies_usd_per_bed_day": [
+    {
+      "value": 57.0,
+      "unit": "US dollars of consumable supplies and equipment per bed-day",
+      "covers": "Spending on consumables (medical supplies, gowns, gloves, catheters) and capital equipment in a regular acute inpatient unit of a US hospital; drugs not included",
+      "applies_to": [
+        "High income"
+      ],
+      "mapping_note": "US prices, applied to high income only.",
+      "source_title": "Environmental footprint of regular and intensive inpatient care in a large US hospital",
+      "publisher": "The International Journal of Life Cycle Assessment (Prasad, Joshi, Lighter et al.), doi:10.1007/s11367-021-01998-8",
+      "year": 2021,
+      "url": "https://networks.sustainablehealthcare.org.uk/sites/default/files/resources/JLCA%20-%20Prasad%20GHGs%20in%20Inpatient%20Unit.pdf",
+      "quote": "Over the course of the year, the acute care unit spent approximately $57/bed day on consumable supplies and equipment. (Section 2.2.2)",
+      "cite": "Prasad et al., US hospital",
+      "short_unit": "US dollars"
+    }
+  ],
+  "cost_per_bed_day_intl_usd_2010": {
+    "unit": "2010 international dollars (PPP) per inpatient bed-day, secondary hospital, model prediction",
+    "covers": "Hotel cost of one inpatient day in a public secondary hospital: staff, capital and food. Drugs and diagnostic tests are not included. International dollars adjust for local price levels; they are not today's US dollars.",
+    "applies_to": "country-specific, all 32 countries",
+    "source_title": "WHO-CHOICE estimates of cost for inpatient and outpatient health service delivery (technical document); method in Stenberg et al., Cost Effectiveness and Resource Allocation 16:11, 2018",
+    "publisher": "World Health Organization",
+    "year": 2021,
+    "url": "https://cdn.who.int/media/docs/default-source/health-economics/who-choice-estimates-of-cost-for-inpatient-and-outpatient-health-service-delivery.pdf?sfvrsn=b814d37e_3&download=true",
+    "quote": "Table 'Cost per inpatient bed day by hospital level (without drugs). Results in 2010 International Dollars (PPP I$)', Secondary Hospital section, column 'Model prediction'. Example row: 'Nigeria 22.61 24.17 51.42 9.04 11.39' (model prediction, mean value from sample, high estimate, low estimate, SD).",
+    "values": {
+      "Australia": 697.25,
+      "Austria": 671.24,
+      "Brazil": 28.17,
+      "Canada": 645.71,
+      "China": 88.32,
+      "Denmark": 675.42,
+      "Egypt": 71.73,
+      "Ethiopia": 8.02,
+      "Finland": 585.95,
+      "France": 554.62,
+      "Germany": 615.66,
+      "India": 35.87,
+      "Ireland": 683.14,
+      "Italy": 510.41,
+      "Japan": 536.07,
+      "Kenya": 14.62,
+      "Malawi": 6.81,
+      "Mexico": 219.45,
+      "Netherlands": 697.08,
+      "New Zealand": 464.66,
+      "Nigeria": 22.61,
+      "Norway": 1026.85,
+      "South Korea": 444.03,
+      "Rwanda": 9.85,
+      "South Africa": 130.83,
+      "Spain": 500.4,
+      "Sweden": 650.28,
+      "Switzerland": 842.31,
+      "Türkiye": 219.99,
+      "Uganda": 10.68,
+      "United Kingdom": 572.88,
+      "United States": 797.05
+    },
+    "name_mapping": {
+      "South Korea": "Republic of Korea",
+      "Türkiye": "Turkey",
+      "United States": "United States of America"
+    }
+  }
+}

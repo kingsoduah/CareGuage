@@ -1,0 +1,400 @@
+{
+  "acute_shock": {
+    "icu_pre_pct": 69.4,
+    "icu_acute_pct": 79.1,
+    "icu_biggest_rise": {
+      "Egypt": 20.1,
+      "Nigeria": 18.1,
+      "Ethiopia": 17.4
+    },
+    "icu_smallest_rise": {
+      "China": 3.4,
+      "New Zealand": 3.2,
+      "Australia": 0.3
+    },
+    "ed_pre_avg_pct": 77.7,
+    "ed_worst_quarter": "2022 Q2",
+    "ed_worst_pct": 57.4,
+    "resp_pre_avg_pct": 8.57,
+    "resp_peak_quarter": "2021 Q1",
+    "resp_peak_pct": 10.63,
+    "resp_back_to_pre_band_quarter": "2023 Q1",
+    "resp_band_rule": "first quarter after the peak at or below pre-pandemic mean + 1 sd"
+  },
+  "elective": {
+    "all_2019_weeks": 9.9,
+    "all_2021_weeks": 17.3,
+    "median_pct_change": 86.1,
+    "countries_within_10pts_of_median": 11,
+    "similar_list": [
+      "South Africa",
+      "Ethiopia",
+      "Brazil",
+      "Kenya",
+      "Uganda",
+      "Mexico",
+      "Spain",
+      "Switzerland",
+      "Austria",
+      "United Kingdom",
+      "Egypt"
+    ],
+    "biggest_rise": {
+      "France": 22.5,
+      "Netherlands": 13.9,
+      "South Africa": 13.7
+    },
+    "smallest_rise": {
+      "China": 2.5,
+      "Japan": 2.2,
+      "New Zealand": 1.2
+    },
+    "nordic_de_2021q1_vs_2024q4": {
+      "Denmark": [
+        17.1,
+        9.2
+      ],
+      "Finland": [
+        13.3,
+        8.4
+      ],
+      "Germany": [
+        24.1,
+        9.0
+      ],
+      "Norway": [
+        14.6,
+        7.6
+      ],
+      "Sweden": [
+        16.2,
+        8.3
+      ]
+    },
+    "uk_by_year": {
+      "2018": {
+        "uk_wait": 7.7,
+        "eu_wait": 9.4,
+        "uk_vs_2019": -0.1
+      },
+      "2019": {
+        "uk_wait": 7.8,
+        "eu_wait": 9.4,
+        "uk_vs_2019": 0.0
+      },
+      "2020": {
+        "uk_wait": 11.8,
+        "eu_wait": 15.1,
+        "uk_vs_2019": 4.0
+      },
+      "2021": {
+        "uk_wait": 13.8,
+        "eu_wait": 22.9,
+        "uk_vs_2019": 6.0
+      },
+      "2022": {
+        "uk_wait": 14.9,
+        "eu_wait": 17.0,
+        "uk_vs_2019": 7.1
+      },
+      "2023": {
+        "uk_wait": 15.6,
+        "eu_wait": 14.0,
+        "uk_vs_2019": 7.8
+      },
+      "2024": {
+        "uk_wait": 15.4,
+        "eu_wait": 12.5,
+        "uk_vs_2019": 7.6
+      }
+    }
+  },
+  "spending": {
+    "uk_period_avg": 4758,
+    "eu_period_avg": 5029,
+    "gap_pct_period": -5.4,
+    "by_year": {
+      "2018": {
+        "uk": 4276.0,
+        "eu": 4524.0,
+        "gap_pct": -5.0
+      },
+      "2019": {
+        "uk": 4415.0,
+        "eu": 4684.0,
+        "gap_pct": -6.0
+      },
+      "2020": {
+        "uk": 4583.0,
+        "eu": 4852.0,
+        "gap_pct": -6.0
+      },
+      "2021": {
+        "uk": 4752.0,
+        "eu": 5014.0,
+        "gap_pct": -5.0
+      },
+      "2022": {
+        "uk": 4895.0,
+        "eu": 5201.0,
+        "gap_pct": -6.0
+      },
+      "2023": {
+        "uk": 5112.0,
+        "eu": 5368.0,
+        "gap_pct": -5.0
+      },
+      "2024": {
+        "uk": 5276.0,
+        "eu": 5563.0,
+        "gap_pct": -5.0
+      }
+    }
+  },
+  "workforce": {
+    "burnout_by_year": {
+      "2018": 59.2,
+      "2019": 62.3,
+      "2020": 66.7,
+      "2021": 70.4,
+      "2022": 73.5,
+      "2023": 69.0,
+      "2024": 64.3
+    },
+    "burnout_peak_year": 2022,
+    "vacancy_by_year": {
+      "2018": 8.4,
+      "2019": 8.7,
+      "2020": 10.7,
+      "2021": 12.1,
+      "2022": 14.5,
+      "2023": 12.0,
+      "2024": 10.1
+    },
+    "vacancy_burnout_r": 0.58,
+    "vacancy_pts_per_10_burnout": 2.87,
+    "n_region_years": 1484,
+    "uk_vacancy_by_year": {
+      "2018": 9.2,
+      "2019": 9.6,
+      "2020": 11.9,
+      "2021": 14.8,
+      "2022": 16.3,
+      "2023": 14.2,
+      "2024": 13.5
+    },
+    "eu_vacancy_by_year": {
+      "2018": 6.1,
+      "2019": 6.5,
+      "2020": 7.8,
+      "2021": 9.1,
+      "2022": 9.8,
+      "2023": 8.5,
+      "2024": 7.4
+    },
+    "uk_burnout_change_2022_2024": -4.3,
+    "other_hic_burnout_change_mean": -8.7,
+    "other_hic_rank_of_uk": 19,
+    "n_hic": 19
+  },
+  "disease": {
+    "slope_per_year_by_who_region": {
+      "African Region": {
+        "cardiovascular_prevalence_pct": 0.128,
+        "diabetes_prevalence_pct": 0.13
+      },
+      "Eastern Mediterranean Region": {
+        "cardiovascular_prevalence_pct": 0.135,
+        "diabetes_prevalence_pct": 0.117
+      },
+      "European Region": {
+        "cardiovascular_prevalence_pct": 0.152,
+        "diabetes_prevalence_pct": 0.118
+      },
+      "Region of the Americas": {
+        "cardiovascular_prevalence_pct": 0.151,
+        "diabetes_prevalence_pct": 0.121
+      },
+      "South-East Asia Region": {
+        "cardiovascular_prevalence_pct": 0.19,
+        "diabetes_prevalence_pct": 0.13
+      },
+      "Western Pacific Region": {
+        "cardiovascular_prevalence_pct": 0.129,
+        "diabetes_prevalence_pct": 0.136
+      }
+    },
+    "cancer_2018": {
+      "High income": 694.0,
+      "Low income": 71.0
+    },
+    "cancer_2024": {
+      "High income": 715.0,
+      "Low income": 64.0
+    },
+    "cancer_hic_to_lic_ratio_2024": 11.2
+  },
+  "clusters": {
+    "k": 3,
+    "silhouette": 0.249,
+    "features": [
+      "shock_icu",
+      "shock_ed",
+      "shock_wait_pct",
+      "shock_excess_mort",
+      "gap_icu",
+      "gap_ed",
+      "gap_wait_pct",
+      "strain_z"
+    ],
+    "profiles": {
+      "0": {
+        "shock_score": 59.3,
+        "recovery_score": 35.0,
+        "strain_score": 52.0,
+        "gap_wait_pct": 42.7,
+        "shock_wait_pct": 78.7,
+        "name": "Hit hard, backlog still high"
+      },
+      "1": {
+        "shock_score": 24.4,
+        "recovery_score": 83.6,
+        "strain_score": 44.0,
+        "gap_wait_pct": 9.9,
+        "shock_wait_pct": 34.7,
+        "name": "Absorbed the shock"
+      },
+      "2": {
+        "shock_score": 65.0,
+        "recovery_score": 49.7,
+        "strain_score": 55.0,
+        "gap_wait_pct": 35.8,
+        "shock_wait_pct": 57.9,
+        "name": "Hit hard, partly recovered"
+      }
+    },
+    "members": {
+      "Absorbed the shock": [
+        "Australia",
+        "China",
+        "Denmark",
+        "Finland",
+        "Japan",
+        "New Zealand",
+        "Norway",
+        "South Korea",
+        "Sweden"
+      ],
+      "Hit hard, backlog still high": [
+        "Brazil",
+        "Canada",
+        "Egypt",
+        "Ethiopia",
+        "France",
+        "Germany",
+        "India",
+        "Ireland",
+        "Italy",
+        "Kenya",
+        "Malawi",
+        "Mexico",
+        "Netherlands",
+        "Nigeria",
+        "South Africa",
+        "Spain",
+        "Switzerland",
+        "T\u00fcrkiye",
+        "United Kingdom",
+        "United States"
+      ],
+      "Hit hard, partly recovered": [
+        "Austria",
+        "Rwanda",
+        "Uganda"
+      ]
+    }
+  },
+  "drivers": {
+    "elective_wait_weeks": {
+      "cv_r2_unseen_countries": 0.246,
+      "importance": {
+        "burnout_index": 0.4906,
+        "vacancy_rate_pct": 0.2551,
+        "nurses_per_1000": 0.2484,
+        "log_spend": 0.1815,
+        "beds_per_1000": 0.1156,
+        "doctors_per_1000": 0.0607,
+        "acute": 0.0353
+      },
+      "direction_per_1sd": {
+        "log_spend": -0.206,
+        "doctors_per_1000": -0.418,
+        "nurses_per_1000": -1.169,
+        "vacancy_rate_pct": 0.37,
+        "burnout_index": 1.538,
+        "beds_per_1000": 0.548,
+        "acute": 1.118
+      }
+    },
+    "ed_4hr_pct": {
+      "cv_r2_unseen_countries": 0.349,
+      "importance": {
+        "beds_per_1000": 0.5137,
+        "burnout_index": 0.3014,
+        "vacancy_rate_pct": 0.2593,
+        "acute": 0.0957,
+        "log_spend": 0.0602,
+        "nurses_per_1000": 0.0462,
+        "doctors_per_1000": 0.0308
+      },
+      "direction_per_1sd": {
+        "log_spend": 8.96,
+        "doctors_per_1000": -2.051,
+        "nurses_per_1000": -0.78,
+        "vacancy_rate_pct": -1.753,
+        "burnout_index": -4.796,
+        "beds_per_1000": -1.535,
+        "acute": 2.725
+      }
+    },
+    "avg_length_of_stay_days": {
+      "cv_r2_unseen_countries": 0.28,
+      "importance": {
+        "beds_per_1000": 1.6892,
+        "log_spend": 0.2095,
+        "doctors_per_1000": 0.0381,
+        "nurses_per_1000": 0.0098,
+        "vacancy_rate_pct": 0.001,
+        "burnout_index": 0.0002,
+        "acute": 0.0
+      },
+      "direction_per_1sd": {
+        "log_spend": 0.585,
+        "doctors_per_1000": -0.532,
+        "nurses_per_1000": -0.464,
+        "vacancy_rate_pct": 0.338,
+        "burnout_index": -0.289,
+        "beds_per_1000": 2.952,
+        "acute": 0.037
+      }
+    }
+  },
+  "waste_totals": {
+    "equiv_beds_freed_all": 4278479,
+    "top_capacity_freed_pct": {
+      "South Korea": 59.8,
+      "Japan": 56.1,
+      "China": 47.4,
+      "Germany": 19.3,
+      "France": 19.1
+    },
+    "top_equiv_beds": {
+      "China": 2700990.0,
+      "Japan": 872326.0,
+      "South Korea": 359892.0,
+      "Germany": 115853.0,
+      "France": 73085.0
+    }
+  },
+  "efficiency_outcome_per_resource_slope": 0.436
+}

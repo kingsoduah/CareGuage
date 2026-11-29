@@ -1,0 +1,17 @@
+# Local data and generated files
+/data/
+ /outputs/
+ /reports/
+ /tools/
+
+# Python environment
+/venv/
+__pycache__/
+*.pyc
+
+# Local environment variables
+.env
+
+# Editor and browser files
+.chrome-shot/
+.vscode/

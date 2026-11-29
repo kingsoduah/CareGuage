@@ -1,0 +1,43 @@
+who_region,year,cardiovascular_prevalence_pct,diabetes_prevalence_pct
+African Region,2018,2.705,4.214
+African Region,2019,2.81,4.338
+African Region,2020,2.975,4.485
+African Region,2021,3.082,4.585
+African Region,2022,3.214,4.747
+African Region,2023,3.338,4.871
+African Region,2024,3.469,4.986
+Eastern Mediterranean Region,2018,6.06,20.772
+Eastern Mediterranean Region,2019,6.183,20.766
+Eastern Mediterranean Region,2020,6.304,20.968
+Eastern Mediterranean Region,2021,6.472,21.036
+Eastern Mediterranean Region,2022,6.59,21.16
+Eastern Mediterranean Region,2023,6.742,21.313
+Eastern Mediterranean Region,2024,6.852,21.438
+European Region,2018,10.013,7.981
+European Region,2019,10.199,8.067
+European Region,2020,10.344,8.173
+European Region,2021,10.498,8.316
+European Region,2022,10.635,8.437
+European Region,2023,10.79,8.555
+European Region,2024,10.94,8.668
+Region of the Americas,2018,7.713,11.191
+Region of the Americas,2019,7.845,11.295
+Region of the Americas,2020,8.033,11.42
+Region of the Americas,2021,8.135,11.514
+Region of the Americas,2022,8.323,11.693
+Region of the Americas,2023,8.472,11.777
+Region of the Americas,2024,8.606,11.909
+South-East Asia Region,2018,4.438,9.706
+South-East Asia Region,2019,4.578,9.838
+South-East Asia Region,2020,4.856,9.965
+South-East Asia Region,2021,5.048,10.076
+South-East Asia Region,2022,5.164,10.217
+South-East Asia Region,2023,5.379,10.376
+South-East Asia Region,2024,5.577,10.48
+Western Pacific Region,2018,8.286,10.093
+Western Pacific Region,2019,8.454,10.233
+Western Pacific Region,2020,8.604,10.369
+Western Pacific Region,2021,8.682,10.467
+Western Pacific Region,2022,8.88,10.708
+Western Pacific Region,2023,8.977,10.797
+Western Pacific Region,2024,9.05,10.869

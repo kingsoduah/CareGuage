@@ -185,9 +185,31 @@ Developed by Team CareGauge for the 10Alytics Global Hackathon 2026.
 
 ## 11. Hackathon Track
 
-**10Alytics Global Hackathon 2026 — Health Track**
+**10Alytics Global Hackathon 2026, Health Track. SDG 12: Responsible consumption and production.**
 
-CareGauge explores how healthcare data can support better capacity planning, service delivery and resource utilisation.
+**Problem statement:** How can healthcare providers increase patient capacity and improve the availability of essential medical supplies while reducing resource wastage, unnecessary procurement, and the environmental impact of healthcare operations?
+
+CareGauge's answer: win capacity back from the beds, staff and supplies a system already has before buying more.
+
+| The track asks | Where CareGauge answers it |
+|---|---|
+| Increase patient capacity | Strain rank; "What to do": beds' worth freed and extra patients a year |
+| Improve availability of essential supplies | Shorter stays and fewer readmissions free beds, staff time and consumables for the next patient |
+| Reduce wastage and unnecessary procurement | "Capacity and waste": stays above peers and avoidable readmissions, the capacity to win back before procuring more |
+| Reduce environmental impact | "What to do": hazardous waste, energy and carbon per bed-day avoided, from published figures (sources in `analysis/assumptions.json`) |
+| Which systems are most under capacity strain | Strain rank: post-pandemic ICU occupancy, emergency 4-hour %, surgery wait (1 = least overloaded) |
+| Which have recovered | Recovery rank: surgery wait now against pre-COVID (1 = closest); Recovered / Partly / Not recovered |
+| Which use resources most efficiently relative to spending and workforce | Efficiency rank: results (emergency 4-hour, surgery wait, readmissions) against countries with similar spending, doctors and nurses |
+| How well systems absorbed the pandemic shock | Shock rank (ICU rise, emergency drop, wait rise, excess deaths; 1 = hit hardest) and the k-means pandemic profiles |
+| Key factors; links between spending, workforce pressure, waiting times and length of stay | "What drives it" (random forest) and "Links and drivers" (rank correlations, recovery and efficiency models) |
+
+**Deliverables in this repository**
+
+- Working prototype and interactive dashboard: https://careguage-fpdcvyhmn7toftckvfjgcc.streamlit.app/
+- Analytical report: `reports/CareGauge_Report.pdf` (executive summary, detailed analysis, models, method notes, actionable insights)
+- Python scripts: `analysis/pipeline.py`, `analysis/links.py`
+- Dataset, raw and processed: `data/` and `outputs/`
+- Impact assessment: "What to do" and "Capacity and waste" pages, report sections 3 and 6
 
 ---
 

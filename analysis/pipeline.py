@@ -278,12 +278,13 @@ def scores(country, perf, wf):
         up(S.ed_4hr_pct), down(S.elective_wait_weeks), down(S.readmission_30d_pct))
     S["eff_input_avg_rank"] = S[["eff_in_rank_spend", "eff_in_rank_doctors", "eff_in_rank_nurses"]].mean(axis=1)
     S["eff_output_avg_rank"] = S[["eff_out_rank_ed", "eff_out_rank_wait", "eff_out_rank_readm"]].mean(axis=1)
-    # Fix 1 (team choice, 29 Nov): compare results with countries at the same income level, so wealth alone
-    # does not decide the rank. efficiency = output avg rank - average output avg rank of its income group.
-    S = S.join(country.set_index("country_name")[["income_group"]].rename(columns={"income_group": "_inc"}))
-    S["eff_peer_output_avg"] = S.groupby("_inc").eff_output_avg_rank.transform("mean")
-    S["eff_peer_n"] = S.groupby("_inc").eff_output_avg_rank.transform("size")
-    S = S.drop(columns="_inc")
+    # Peers by resources (30 Nov): the track asks for efficiency "relative to their spending and workforce", so a
+    # country's results are compared with countries that have similar spending, doctors and nurses: the third of the
+    # 32 countries it falls in on the resources average rank (low / middle / high resources, 10 to 11 countries each).
+    S["eff_resource_group"] = pd.qcut(S.eff_input_avg_rank.rank(method="first"), 3,
+                                      labels=["Low resources", "Middle resources", "High resources"]).astype(str)
+    S["eff_peer_output_avg"] = S.groupby("eff_resource_group").eff_output_avg_rank.transform("mean")
+    S["eff_peer_n"] = S.groupby("eff_resource_group").eff_output_avg_rank.transform("size")
     S["eff_output_minus_input"] = S.eff_output_avg_rank - S.eff_input_avg_rank
     S["efficiency_resid"] = S.eff_output_avg_rank - S.eff_peer_output_avg
     S["efficiency_score"] = to100(S.efficiency_resid)

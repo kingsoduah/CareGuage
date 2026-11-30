@@ -110,7 +110,7 @@ def page_home():
     st.markdown("#### How 32 health systems carried the pandemic, who recovered, and where capacity is being wasted")
     note("CareGauge is for people who run health systems: ministries, regional health boards, hospital managers. "
          "It answers four questions for every country, in numbers: <b>How overloaded are the hospitals now? "
-         "How hard did COVID hit? Have they recovered? Are they getting good results for their money and staff?</b> "
+         "How hard did COVID hit? Have they recovered? Do they get better results than countries with similar spending and staff?</b> "
          "It also estimates how many more patients the <i>same</i> beds could treat if patients did not stay longer "
          "than their peers or keep coming back, which is capacity gained without buying anything new.")
     st.write("")
@@ -121,9 +121,26 @@ def page_home():
     with c3: card("Wait for planned surgery", f'{w["all_2019_weeks"]} → {w["all_2021_weeks"]} wks', "2019 → 2021")
     with c4: card("Staff burnout peak", f'{wk["burnout_by_year"][str(wk["burnout_peak_year"])]}', f'in {wk["burnout_peak_year"]}, on a 0 to 100 scale')
     st.write("")
+    st.subheader("How CareGauge answers the Health Track")
+    st.caption("SDG 12, responsible consumption and production: win capacity back from the beds, staff and supplies a "
+               "system already has before buying more.")
+    st.markdown("""
+| The track asks | Where CareGauge answers it |
+|---|---|
+| Increase patient capacity | **Strain rank**; **What to do**: beds' worth freed and extra patients a year |
+| Improve availability of essential supplies | Shorter stays and fewer readmissions free beds, staff time and consumables for the next patient (**What to do**, **Capacity and waste**) |
+| Reduce wastage and unnecessary procurement | **Capacity and waste**: stays above peers and avoidable readmissions, the capacity to win back before procuring more |
+| Reduce environmental impact | **What to do**: hazardous waste, energy and carbon per bed-day avoided, from published figures where they exist |
+| Which systems are most under capacity strain | **Strain rank** (Overview, Country view) |
+| Which have recovered | **Recovery rank** and label (surgery waits against pre-COVID) |
+| Which use resources most efficiently relative to spending and workforce | **Efficiency rank** (results against countries with similar spending, doctors and nurses) |
+| How well systems absorbed the pandemic shock | **Shock rank**, **Shock and recovery** page, pandemic profile model |
+| Key factors and links between spending, workforce pressure, waits and length of stay | **What drives it**, **Links and drivers** |
+""")
+    st.write("")
     st.subheader("Where every country stands")
     st.caption("Each column is a rank from 1 to 32. Strain: 1 = least overloaded now, 32 = most overloaded. COVID shock: 1 = hit hardest. "
-               "Recovery: 1 = closest to its pre-COVID level. Efficiency: 1 = most care for its money and staff. "
+               "Recovery: 1 = closest to its pre-COVID level. Efficiency: 1 = best results compared with countries with similar spending and staff. "
                "Click a column to sort.")
     tbl = S[["who_region", "income_group", "strain_rank", "shock_rank", "recovery_rank", "efficiency_rank",
              "recovery_status", "cluster_name"]].rename(columns={
@@ -162,7 +179,8 @@ def country_story(c):
                  f"{r.post_ed:.0f}% of emergency patients are now seen within 4 hours "
                  f"({'down' if r.gap_ed > 0 else 'up'} {abs(r.gap_ed):.0f} points on before COVID).")
     eff = "better" if r.efficiency_resid > 0 else "worse"
-    lines.append(f"Compared with other {r.income_group.lower()} countries, its care results are **{eff}** "
+    lines.append(f"Compared with countries with similar spending, doctors and nurses ({r.eff_resource_group.lower()} third), "
+                 f"its care results are **{eff}** "
                  f"(results rank {r.eff_output_avg_rank:.1f} against a peer average of {r.eff_peer_output_avg:.1f}): efficiency ranks "
                  f"**{r.efficiency_rank} of 32** (1 = best value).")
     if r.capacity_freed_pct > 0.5:
@@ -193,8 +211,8 @@ def page_country():
                   f"1 = surgery wait closest to pre-COVID. {r.recovery_status}: wait now "
                   f"{abs(r.gap_wait_pct):.0f}% {'above' if r.gap_wait_pct >= 0 else 'below'} its pre-COVID level")
     with c4: card("Efficiency", f"{r.efficiency_rank} of 32",
-                  f"1 = best results for its income level. Results rank {r.eff_output_avg_rank:.1f} vs "
-                  f"{r.income_group.lower()} peers {r.eff_peer_output_avg:.1f} = {r.efficiency_resid:+.1f}")
+                  f"1 = best results for its spending and staff. Results rank {r.eff_output_avg_rank:.1f} vs "
+                  f"{r.eff_resource_group.lower()} peers {r.eff_peer_output_avg:.1f} = {r.efficiency_resid:+.1f}")
     st.write("")
     st.subheader("What the numbers say")
     for ln in country_story(c):
@@ -284,7 +302,7 @@ def todo_issues(c):
              text=f"{t.vacancy_now:.1f}% of funded clinical posts are empty, against a 32-country average of "
                   f"{t.vacancy_avg32:.1f}%"),
         dict(key="eff", ok=eff_rank >= 22, rank=t.rank_efficiency,
-             text=f"it gets less care for its money and staff than most: efficiency ranks {eff_rank} of 32 (1 = best value)"),
+             text=f"its care results trail countries with similar spending and staff: efficiency ranks {eff_rank} of 32 (1 = best value)"),
     ]
     return out
 
@@ -724,14 +742,14 @@ and the averages are ranked again to give its final position. Ties share the ave
 - *Recovery* (1 = closest to pre-COVID): rank on one measure, the surgery wait, because the brief's "who recovered"
   question is about the elective backlog. Gap = (2023 to 2024 wait ÷ pre-COVID wait − 1) × 100; smallest gap = 1.
   Emergency 4-hour performance is reported separately: it is still below its pre-COVID level almost everywhere.
-- *Efficiency* (1 = best value): are a country's results better than those of countries with the same kind of money?
+- *Efficiency* (1 = best value): the track asks which systems use resources most efficiently relative to their
+  spending and workforce. Resources: rank spending per person, doctors and nurses per 1,000 (most = 32) and average
+  the three; the 32 countries are split into thirds on that average (low, middle, high resources; 10 or 11 each).
   Results: rank emergency 4-hour % (highest = 32), surgery wait (shortest = 32) and 30-day readmissions (fewest = 32)
-  and average the three. Peer average: the mean results rank of all countries in the same World Bank income group.
-  Efficiency = results average − peer average; positive = better results than its income peers. Largest = rank 1.
-  Whole period 2018 to 2024. Resources (spending, doctors, nurses ranked, most = 32) are shown for context.
+  and average the three. Efficiency = results average − average results of its resource third; positive = better
+  results than countries with similar spending and staff. Largest = rank 1. Whole period 2018 to 2024.
   Why peers: subtracting a resources rank directly favours poorer countries (a rich country's resources rank is near 32,
-  so it can hardly score above it). Comparing within income groups removes that. Caveat: three of the four income
-  groups have only 4 or 5 countries, so their peer averages rest on few countries.
+  so it can hardly score above it). Comparing within resource thirds removes that.
 - Charts that need a 0 to 100 scale use (32 − average rank) ÷ 31 × 100.
 - *Recovery status*: surgery wait in 2023 to 2024 within 10% of pre-pandemic = Recovered; within 40% = Partly; above = Not recovered.
 

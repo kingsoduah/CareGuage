@@ -154,9 +154,9 @@ Burnout is the top driver of surgery waits. More beds go with longer stays, whic
 
 **4.4 Recovery model and efficiency model (links tests, Parts B and C).** Recovery: we screened spending, doctors, nurses, beds, pre-pandemic burnout, and burnout and vacancy change 2022 to 2024 against each country's remaining wait gap. Only the size of the original wait shock passed after correcting for many tests (rank correlation +0.70). A five-factor model explains 28% of the gap in unseen countries (leave-one-out; 52% in sample). Without shock size, the other four explain 4%: resources and staff pressure add almost nothing once the size of the hit is known.
 
-Efficiency: we tested staff mix, vacancies, burnout, beds and length of stay against the efficiency score. None was clearly linked. A five-factor model did worse than guessing the average on unseen countries (leave-one-out R² -0.40; 9% in sample). This is a tested null: what makes a country efficient here is not in these columns.
+Efficiency: we tested staff mix, vacancies, burnout, beds and length of stay against the efficiency score. None was clearly linked. A five-factor model did worse than guessing the average on unseen countries (leave-one-out R² -0.40; 7% in sample). This is a tested null: what makes a country efficient here is not in these columns.
 
-**4.5 Rule-based rankings (all 32 countries).** Least overloaded now (strain rank 1 to 3): Norway, Canada, Finland. Most overloaded: Brazil (32). Hit hardest (shock rank 1 to 3): Netherlands, India, Austria. Best value against income peers (efficiency rank 1 to 3): Finland, New Zealand, Türkiye; last are South Korea (32) and Italy (31). Nigeria: strain 11, shock 11, recovery 10, efficiency 20.
+**4.5 Rule-based rankings (all 32 countries).** Least overloaded now (strain rank 1 to 3): Norway, Canada, Finland. Most overloaded: Brazil (32). Hit hardest (shock rank 1 to 3): Netherlands, India, Austria. Best value against countries with similar spending and staff (efficiency rank 1 to 3): Finland, Türkiye, New Zealand; last are Brazil (32) and South Korea (31). Nigeria: strain 11, shock 11, recovery 10, efficiency 22.
 
 ## 5. Method notes
 
@@ -165,7 +165,7 @@ Efficiency: we tested staff mix, vacancies, burnout, beds and length of stay aga
 - *Strain* (1 = least overloaded): post-pandemic ICU occupancy (emptiest = 1), ED 4-hour % (highest = 1), surgery wait (shortest = 1). Burnout and vacancies are left out on purpose: they are tested as drivers (Section 4), and including them would make the test circular.
 - *COVID shock* (1 = hit hardest): rise in ICU occupancy pre to acute, drop in ED 4-hour %, % rise in surgery wait, acute-phase excess deaths.
 - *Recovery* (1 = closest to pre-pandemic): surgery wait only. Gap % = (post wait / pre wait - 1) x 100, smallest = 1. Post = 2023 to 2024. Labels: within 10% Recovered, within 40% Partly recovered, else Not recovered.
-- *Efficiency* (1 = best value): results average rank of ED 4-hour %, surgery wait and 30-day readmissions (32 = best), minus the average results rank of the country's World Bank income group. Largest = 1. Whole period 2018 to 2024. Three of the four income groups have only 4 or 5 countries, so peer averages rest on few countries.
+- *Efficiency* (1 = best value): results average rank of ED 4-hour %, surgery wait and 30-day readmissions (32 = best), minus the average results rank of countries with similar resources. Resources = average rank of spending per person, doctors and nurses per 1,000 (most = 32); the 32 countries are split into thirds on it (10 or 11 each). This answers the track's "relative to their spending and workforce" and avoids favouring poorer countries, which a plain results-minus-resources rank does. Largest = 1. Whole period 2018 to 2024.
 
 **Headline numbers.**
 

@@ -153,8 +153,8 @@ def render_links(show, card, note, FOOTER, colours):
 
     # ------------------------------------------------------------ Part C
     st.subheader("3. What efficient countries have in common")
-    note("Efficiency asks whether a country gets better care results than other countries at the same income level: its "
-         "average rank on results (emergency 4-hour, surgery waits, readmissions) minus the average for its income group. "
+    note("Efficiency asks whether a country gets better care results than countries with similar spending, doctors and nurses: its "
+         "average rank on results (emergency 4-hour, surgery waits, readmissions) minus the average for its resources third. "
          "We compare the "
          "top third (11 countries) with the bottom third (11 countries).")
     st.write("")

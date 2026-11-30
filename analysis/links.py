@@ -212,7 +212,7 @@ LABELS = {
     "vacancy_change_22_24": "Vacancy change 2022 to 2024 (points)", "shock_wait_pct": "Size of the COVID wait shock (%)",
     "nurses_per_doctor": "Nurses per doctor",
     "gap_wait_pct": "Wait still above pre-COVID (%)", "wait_recovered_pct": "Share of the wait rise undone (%)",
-    "recovery_score": "Recovery score (0 to 100)", "efficiency_resid": "Efficiency (results rank minus income-peer average)",
+    "recovery_score": "Recovery score (0 to 100)", "efficiency_resid": "Efficiency (results rank minus resource-peer average)",
 }
 SHORT = {"log_spend": "spending", "burnout_index": "burnout", "vacancy_rate_pct": "vacancies",
          "staff_per_1000": "staff numbers", "elective_wait_weeks": "surgery waits",
@@ -433,7 +433,7 @@ def part_c(S):
     _ = ns
     sent.append(f"Income group and healthcare model do not separate efficient from inefficient countries "
                 f"(group test p = {cat_p['income_group']:.2f} and {cat_p['healthcare_model']:.2f}). That is partly by "
-                f"design: efficiency already compares each country with its income-group peers.")
+                f"design: efficiency already compares each country with countries of similar spending and staff.")
     if m["r2_leave_one_out"] <= 0:
         fit_txt = (f"A small model with five factors (staff mix, vacancies, burnout, beds, length of stay) does worse "
                    f"than simply guessing the average for countries it had not seen (leave-one-out R² "

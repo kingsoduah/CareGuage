@@ -1558,38 +1558,38 @@
         "Canada",
         "Finland",
         "Japan",
-        "Mexico",
         "New Zealand",
         "Norway",
-        "Rwanda",
         "South Africa",
+        "Spain",
+        "Sweden",
         "Türkiye",
-        "Uganda",
+        "United Kingdom",
         "United States"
       ],
       "Middle third": [
+        "China",
         "Egypt",
+        "France",
         "Germany",
         "India",
         "Ireland",
-        "Kenya",
-        "Nigeria",
-        "Spain",
-        "Sweden",
+        "Mexico",
+        "Rwanda",
         "Switzerland",
-        "United Kingdom"
+        "Uganda"
       ],
       "Bottom third": [
         "Australia",
         "Austria",
         "Brazil",
-        "China",
         "Denmark",
         "Ethiopia",
-        "France",
         "Italy",
+        "Kenya",
         "Malawi",
         "Netherlands",
+        "Nigeria",
         "South Korea"
       ]
     },
@@ -1598,55 +1598,55 @@
         "factor": "nurses_per_doctor",
         "label": "Nurses per doctor",
         "medians": {
-          "Top third": 4.251,
+          "Top third": 3.746,
           "Bottom third": 2.981
         },
-        "p": 0.293
+        "p": 0.896
       },
       {
         "factor": "vacancy_rate_pct",
         "label": "Vacant posts (%)",
         "medians": {
-          "Top third": 8.419,
-          "Bottom third": 8.815
+          "Top third": 7.955,
+          "Bottom third": 8.259
         },
-        "p": 0.948
+        "p": 1.0
       },
       {
         "factor": "burnout_index",
         "label": "Staff burnout (0 to 100)",
         "medians": {
-          "Top third": 64.914,
-          "Bottom third": 64.356
+          "Top third": 66.267,
+          "Bottom third": 63.446
         },
-        "p": 0.393
+        "p": 0.03
       },
       {
         "factor": "burnout_change_22_24",
         "label": "Burnout change 2022 to 2024 (points)",
         "medians": {
-          "Top third": -7.82,
+          "Top third": -7.61,
           "Bottom third": -9.455
         },
-        "p": 0.076
+        "p": 0.036
       },
       {
         "factor": "beds_per_1000",
         "label": "Beds per 1,000",
         "medians": {
-          "Top third": 2.636,
-          "Bottom third": 3.194
+          "Top third": 2.745,
+          "Bottom third": 2.546
         },
-        "p": 0.264
+        "p": 0.599
       },
       {
         "factor": "avg_length_of_stay_days",
         "label": "Length of stay (days)",
         "medians": {
-          "Top third": 5.294,
-          "Bottom third": 5.474
+          "Top third": 6.931,
+          "Bottom third": 5.387
         },
-        "p": 0.189
+        "p": 0.555
       }
     ],
     "categorical": {
@@ -1664,24 +1664,24 @@
         ],
         "counts": [
           [
-            6,
-            6,
-            7
+            9,
+            4,
+            6
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            2
           ],
           [
             2,
-            0,
-            2
-          ],
-          [
-            0,
-            4,
-            0
-          ],
-          [
-            3,
-            0,
-            2
+            2,
+            1
           ]
         ]
       },
@@ -1700,24 +1700,24 @@
         ],
         "counts": [
           [
-            4,
-            4,
+            7,
+            1,
             4
           ],
           [
-            3,
+            2,
+            4,
+            2
+          ],
+          [
+            1,
             2,
             3
           ],
           [
-            2,
-            1,
-            3
-          ],
-          [
-            1,
+            0,
             3,
-            1
+            2
           ],
           [
             1,
@@ -1728,92 +1728,92 @@
       }
     },
     "categorical_p": {
-      "income_group": 0.999,
-      "healthcare_model": 0.77
+      "income_group": 0.658,
+      "healthcare_model": 0.661
     },
     "screen": [
       {
         "outcome": "efficiency_resid",
         "factor": "nurses_per_doctor",
         "label": "Nurses per doctor",
-        "rho": 0.128,
-        "p": 0.486,
+        "rho": 0.019,
+        "p": 0.916,
         "ci": [
-          -0.205,
-          0.459
+          -0.339,
+          0.365
         ],
-        "strength": "weak",
-        "q": 0.584,
+        "strength": "none",
+        "q": 0.979,
         "sig_after_correction": false
       },
       {
         "outcome": "efficiency_resid",
         "factor": "vacancy_rate_pct",
         "label": "Vacant posts (%)",
-        "rho": 0.028,
-        "p": 0.879,
+        "rho": 0.013,
+        "p": 0.944,
         "ci": [
-          -0.323,
-          0.393
+          -0.342,
+          0.392
         ],
         "strength": "none",
-        "q": 0.879,
+        "q": 0.979,
         "sig_after_correction": false
       },
       {
         "outcome": "efficiency_resid",
         "factor": "burnout_index",
         "label": "Staff burnout (0 to 100)",
-        "rho": 0.235,
-        "p": 0.196,
+        "rho": 0.303,
+        "p": 0.092,
         "ci": [
-          -0.154,
-          0.56
+          -0.059,
+          0.605
         ],
-        "strength": "weak",
-        "q": 0.43,
+        "strength": "moderate",
+        "q": 0.277,
         "sig_after_correction": false
       },
       {
         "outcome": "efficiency_resid",
         "factor": "burnout_change_22_24",
         "label": "Burnout change 2022 to 2024 (points)",
-        "rho": 0.341,
-        "p": 0.056,
+        "rho": 0.421,
+        "p": 0.017,
         "ci": [
-          -0.025,
-          0.637
+          0.058,
+          0.694
         ],
         "strength": "moderate",
-        "q": 0.339,
+        "q": 0.099,
         "sig_after_correction": false
       },
       {
         "outcome": "efficiency_resid",
         "factor": "beds_per_1000",
         "label": "Beds per 1,000",
-        "rho": -0.163,
-        "p": 0.373,
+        "rho": 0.005,
+        "p": 0.979,
         "ci": [
-          -0.518,
-          0.183
+          -0.378,
+          0.362
         ],
-        "strength": "weak",
-        "q": 0.56,
+        "strength": "none",
+        "q": 0.979,
         "sig_after_correction": false
       },
       {
         "outcome": "efficiency_resid",
         "factor": "avg_length_of_stay_days",
         "label": "Length of stay (days)",
-        "rho": -0.225,
-        "p": 0.215,
+        "rho": -0.033,
+        "p": 0.858,
         "ci": [
-          -0.567,
-          0.125
+          -0.406,
+          0.319
         ],
-        "strength": "weak",
-        "q": 0.43,
+        "strength": "none",
+        "q": 0.979,
         "sig_after_correction": false
       }
     ],
@@ -1827,65 +1827,66 @@
         "avg_length_of_stay_days"
       ],
       "n": 32,
-      "r2_in_sample": 0.088,
-      "r2_leave_one_out": -0.397,
+      "r2_in_sample": 0.073,
+      "r2_leave_one_out": -0.402,
       "coefs": [
-        {
-          "key": "avg_length_of_stay_days",
-          "label": "Length of stay (days)",
-          "coef_per_sd": -0.973,
-          "ci": [
-            -5.35,
-            3.345
-          ],
-          "sig": false
-        },
         {
           "key": "burnout_index",
           "label": "Staff burnout (0 to 100)",
-          "coef_per_sd": 0.845,
+          "coef_per_sd": 1.009,
           "ci": [
-            -1.312,
-            2.622
+            -1.276,
+            3.022
           ],
           "sig": false
         },
         {
           "key": "nurses_per_doctor",
           "label": "Nurses per doctor",
-          "coef_per_sd": 0.278,
+          "coef_per_sd": -0.524,
           "ci": [
-            -1.902,
-            2.003
-          ],
-          "sig": false
-        },
-        {
-          "key": "vacancy_rate_pct",
-          "label": "Vacant posts (%)",
-          "coef_per_sd": -0.233,
-          "ci": [
-            -1.921,
-            1.769
+            -2.817,
+            1.455
           ],
           "sig": false
         },
         {
           "key": "beds_per_1000",
           "label": "Beds per 1,000",
-          "coef_per_sd": 0.078,
+          "coef_per_sd": -0.413,
           "ci": [
-            -3.98,
-            4.605
+            -4.897,
+            4.712
+          ],
+          "sig": false
+        },
+        {
+          "key": "vacancy_rate_pct",
+          "label": "Vacant posts (%)",
+          "coef_per_sd": -0.237,
+          "ci": [
+            -2.023,
+            1.746
+          ],
+          "sig": false
+        },
+        {
+          "key": "avg_length_of_stay_days",
+          "label": "Length of stay (days)",
+          "coef_per_sd": 0.168,
+          "ci": [
+            -4.919,
+            4.955
           ],
           "sig": false
         }
       ]
     },
     "sentences": [
-      "The other factors show no clear link to efficiency (rank correlations): burnout change 2022 to 2024 +0.34, staff burnout +0.23, length of stay -0.23, beds per 1,000 -0.16, nurses per doctor +0.13, vacant posts +0.03.",
-      "Income group and healthcare model do not separate efficient from inefficient countries (group test p = 1.00 and 0.77). That is partly by design: efficiency already compares each country with its income-group peers.",
-      "A small model with five factors (staff mix, vacancies, burnout, beds, length of stay) does worse than simply guessing the average for countries it had not seen (leave-one-out R² -0.40), and fits only 9% even on its own data. This is a tested null: what makes a country efficient here is not in these columns."
+      "Only one factor passes the usual test on its own: burnout change 2022 to 2024 (rank correlation +0.42, p = 0.017). After allowing for testing 6 factors at once it no longer passes (adjusted p = 0.099), so treat it as a lead, not a finding.",
+      "The other factors show no clear link to efficiency (rank correlations): staff burnout +0.30, length of stay -0.03, nurses per doctor +0.02, vacant posts +0.01, beds per 1,000 +0.01.",
+      "Income group and healthcare model do not separate efficient from inefficient countries (group test p = 0.66 and 0.66). That is partly by design: efficiency already compares each country with countries of similar spending and staff.",
+      "A small model with five factors (staff mix, vacancies, burnout, beds, length of stay) does worse than simply guessing the average for countries it had not seen (leave-one-out R² -0.40), and fits only 7% even on its own data. This is a tested null: what makes a country efficient here is not in these columns."
     ]
   },
   "settings": {

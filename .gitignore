@@ -3,6 +3,7 @@ outputs/shots/
 
 # Python environment
 /venv/
+.venv/
 __pycache__/
 *.pyc
 *.log

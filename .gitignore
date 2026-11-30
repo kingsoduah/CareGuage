@@ -1,13 +1,11 @@
 # Local data and generated files
-/data/
- /outputs/
- /reports/
- /tools/
+outputs/shots/
 
 # Python environment
 /venv/
 __pycache__/
 *.pyc
+*.log
 
 # Local environment variables
 .env

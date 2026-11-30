@@ -316,14 +316,14 @@
   },
   "drivers": {
     "elective_wait_weeks": {
-      "cv_r2_unseen_countries": 0.246,
+      "cv_r2_unseen_countries": 0.245,
       "importance": {
-        "burnout_index": 0.4906,
+        "burnout_index": 0.4905,
         "vacancy_rate_pct": 0.2551,
-        "nurses_per_1000": 0.2484,
+        "nurses_per_1000": 0.2485,
         "log_spend": 0.1815,
-        "beds_per_1000": 0.1156,
-        "doctors_per_1000": 0.0607,
+        "beds_per_1000": 0.1155,
+        "doctors_per_1000": 0.0606,
         "acute": 0.0353
       },
       "direction_per_1sd": {
@@ -340,12 +340,12 @@
       "cv_r2_unseen_countries": 0.349,
       "importance": {
         "beds_per_1000": 0.5137,
-        "burnout_index": 0.3014,
+        "burnout_index": 0.3015,
         "vacancy_rate_pct": 0.2593,
         "acute": 0.0957,
-        "log_spend": 0.0602,
+        "log_spend": 0.0599,
         "nurses_per_1000": 0.0462,
-        "doctors_per_1000": 0.0308
+        "doctors_per_1000": 0.031
       },
       "direction_per_1sd": {
         "log_spend": 8.96,
@@ -358,9 +358,9 @@
       }
     },
     "avg_length_of_stay_days": {
-      "cv_r2_unseen_countries": 0.28,
+      "cv_r2_unseen_countries": 0.281,
       "importance": {
-        "beds_per_1000": 1.6892,
+        "beds_per_1000": 1.6893,
         "log_spend": 0.2095,
         "doctors_per_1000": 0.0381,
         "nurses_per_1000": 0.0098,
